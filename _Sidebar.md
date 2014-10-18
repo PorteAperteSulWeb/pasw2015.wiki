@@ -1,2 +1,2 @@
-[**Porte Aperte sul Web**](http://www.porteapertesulweb.it)
-[**WPGov**](http://www.wpgov.it)
+* [Porte Aperte sul Web](http://www.porteapertesulweb.it)
+* [WPGov](http://www.wpgov.it)
