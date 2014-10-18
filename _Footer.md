@@ -1,0 +1,1 @@
+Pasw2015 è un progetto [**Porte Aperte sul Web**](http://www.porteapertesulweb.it), comunità di pratica promossa da [**USR Lombardia**](http://www.istruzione.lombardia.it) con l'appoggio di [IWA](http://www.iwa.it) e [WPGov](http://www.wpgov.it)
