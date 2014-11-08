@@ -4,7 +4,7 @@ Ricordarsi prima di creare un account google e di effettuare l’accesso con le 
 Loggarsi come amministratore ed andare in impostazioni di Pasw2015
 Inserire i codici richiesti
 ID Monitoraggio
-![ID Monitoraggio](http://wpgov.it/kaleidos/images/2014/11/08/ga.png)
+![ID Monitoraggio](http://i58.tinypic.com/dwcnlg.jpg)
 
 ##Restituzione di errore
 
