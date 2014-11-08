@@ -1,1 +1,1 @@
- ![My Unicorn](http://github.com/unicorn.png)
+ ![My Unicorn](https://avatars0.githubusercontent.com/u/6541847?v=3)
