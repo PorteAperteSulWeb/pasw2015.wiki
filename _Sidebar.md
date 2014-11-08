@@ -1,1 +1,0 @@
-![Porte Aperte sul Web](http://www.porteapertesulweb.it/nuovo/wp-content/themes/RDperPASW/images/logopab.gif)
