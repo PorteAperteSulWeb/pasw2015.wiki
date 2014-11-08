@@ -1,6 +1,6 @@
 Guida a cura di Caterina Toccafondi
 
-***
+_Questa soluzione però aumenta il rischio di accessi non autorizzati, quindi utilizzate un servizio di posta creato appositamente per GA_
 
 ##Configurare Google Analytics nel tema Pasw2015
 Nel tema Pasw2015 la configurazione di Google Analytics è molto semplice perché nativamente è già tutto predisposto occorre solo personalizzare e capire in caso di restituzione di errore cosa modificare.
