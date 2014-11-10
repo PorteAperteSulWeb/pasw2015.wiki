@@ -34,7 +34,7 @@ WordPress tutte le informazioni necessarie per fargli capire che il tema che sti
 realizzando è figlio legittimo di cotanto padre. Tutto avviene nella prime righe
 commentate del file:  
 `/*`  
-`Theme Name: Pasw2015 Child (scrivere il nome del tema che si vuole utilizzare - importante)`  
+`Theme Name: Pasw2015-Child (scrivere il nome del tema che si vuole utilizzare - importante)`  
 `Description: Tema Child per il tema pasw2015 (a piacere)`  
 `Author: Cate (a piacere)`  
 `Author URL: http://catewp2.altervista.org/ (URL:del sito)`  
