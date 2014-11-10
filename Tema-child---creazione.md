@@ -13,7 +13,7 @@ immaginiamo di creare un tema child con il solo file style.css (unico file richi
 necessariamente affichè il tema child possa esistere): attivando questo tema child,
 WordPress leggerà il contenuto del file style.css dal nuovo tema appunto, ma
 continuerà a leggere le altre pagine (come ad esempio 404.php o header.php ecc) dal
-tema orginario.
+tema orginario.  
 Se invece volessimo apportare modifiche ad altri file dobbiamo copiare nella cartella i
 file che ci interessano.
 
