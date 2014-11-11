@@ -91,12 +91,12 @@ Se vogliamo appunto modificare il piè di pagina del sito, prendiamo il file foo
 del tema originale, lo copiamo nel tema child, e qui lo modifichiamo. Qualcosa va
 storto? Nessun problema, cancelliamo il file dal tema child e immediatamente caricato
 quello del tema originale.
-##Unica eccezione: le funzioni del tema, funcion.php
+##Unica eccezione: le funzioni del tema, functions.php
 Questo punto è molto importante: se per quanto riguarda le parti del template vale la
 regola che il file del tema child sostituisce quello del tema originale, questo non vale
-per il file delle funzioni del tema, il file function.php (da non confondere con l’omonimo
+per il file delle funzioni del tema, il file functions.php (da non confondere con l’omonimo
 file di WordPress, situato nella cartella wp-includes).
-Il file function.php del tema child non si sostituisce ma si aggiunge a quello del file
-originale. Nel tema child il file function.php può essere un file vuoto a cui aggiungere
+Il file functions.php del tema child non si sostituisce ma si aggiunge a quello del file
+originale. Nel tema child il file functions.php può essere un file vuoto a cui aggiungere
 nuove funzioni e modificare alcune di quelle originali, ma tutte le altre funzioni
 presenti nel file originale del tema verranno caricate.
