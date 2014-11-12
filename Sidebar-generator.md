@@ -7,7 +7,7 @@ Con il rilascio della versione 1.0 di Pasw2015, sono state introdotte tante novi
 Il tema, infatti, nella sua configurazione nativa, mette già a disposizione tutti gli strumenti necessari per l’implementazione del sito scolastico, anche senza dover necessariamente attivare i moduli.
 ####1.2 ATTIVAZIONE MODULI
 I moduli, al momento dell’installazione del tema Pasw 2015, sono disattivati per impostazione predefinita. Per poterli attivare bisogna accedere alla gestione moduli dalla bacheca, tramite il menu Pasw 2015 => Moduli.
-immagine1
+![immagine1](http://s27.postimg.org/rwgbfr6nn/sidebar_01.jpg)
 Selezionare la voce di menu “Moduli” per aprire la finestra “Funzioni aggiuntive integrate”.
 Individuare il modulo che s’intende utilizzare e fare clic su ”Attiva”.
 ###2 IL MODULO SIDEBARS GENERATOR
