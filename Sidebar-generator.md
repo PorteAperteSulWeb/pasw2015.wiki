@@ -7,9 +7,10 @@ Con il rilascio della versione 1.0 di Pasw2015, sono state introdotte tante novi
 Il tema, infatti, nella sua configurazione nativa, mette già a disposizione tutti gli strumenti necessari per l’implementazione del sito scolastico, anche senza dover necessariamente attivare i moduli.
 ####1.2 ATTIVAZIONE MODULI
 I moduli, al momento dell’installazione del tema Pasw 2015, sono disattivati per impostazione predefinita. Per poterli attivare bisogna accedere alla gestione moduli dalla bacheca, tramite il menu Pasw 2015 => Moduli.
-![immagine1](http://s27.postimg.org/rwgbfr6nn/sidebar_01.jpg)
+![immagine1-moduli](http://s27.postimg.org/rwgbfr6nn/sidebar_01.jpg)
 Selezionare la voce di menu “Moduli” per aprire la finestra “Funzioni aggiuntive integrate”.
 Individuare il modulo che s’intende utilizzare e fare clic su ”Attiva”.
+![immagine2-finestra funzioni aggiuntive](http://s13.postimg.org/s6mx20won/sidebar_02.jpg)
 ###2 IL MODULO SIDEBARS GENERATOR
 ####2.1 A COSA SERVE E QUANDO È UTILE UTILIZZARLO
 Il modulo Sidebar Generator consente di creare e gestire più barre laterali personalizzate e associarle alle singole pagine.
@@ -18,7 +19,9 @@ personalizzazione delle pagine ordinata e funzionale.
 ####2.2 COME FUNZIONA
 1. Attivare il modulo “Sidebars Generator”, seguendo le istruzioni riportate al punto 1.2.
 2. Notare che in bacheca, è stata aggiunta una nuova voce al menu principale di Pasw 2015 con il nome di “Sidebar”.
+![immagine3-menu sidebar](http://s8.postimg.org/3jr5fjbr9/sidebar_03.jpg)
     Fare clic su Sidebar per aprire la finestra “Barre Laterali Pasw”.
+![immagine4-barre laterali pasw](http://s13.postimg.org/3wn1odugn/sidebar_04.jpg)
 3. Fare clic sul pulsante “Aggiungi Nuova Sidebar”.
     Nella finestra modale inserire il nome scelto per la sidebar personalizzata, ad esempio “La mia Sidebar”, e confermare.
 4. Accertarsi che la sidebar appena creata sia stata inserita nell’elenco delle sidebar personalizzate.
