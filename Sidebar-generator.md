@@ -26,13 +26,18 @@ personalizzazione delle pagine ordinata e funzionale.
 ![immagine4-barre laterali pasw](http://s13.postimg.org/3wn1odugn/sidebar_04.jpg)
 3. Fare clic sul pulsante “Aggiungi Nuova Sidebar”.
     Nella finestra modale inserire il nome scelto per la sidebar personalizzata, ad esempio “La mia Sidebar”, e confermare.
+![immagine5-nome sidebar](http://s7.postimg.org/6f2v0jgfv/sidebar_05.jpg)
 4. Accertarsi che la sidebar appena creata sia stata inserita nell’elenco delle sidebar personalizzate.
+![immagine5-elenco sidebar personalizzate](http://s28.postimg.org/949tzmpzh/sidebar_06.jpg)
 5. Da Aspetto => Widget, portasi nella pagina dei widget.
     Individuare la nuova sidebar “La mia Sidebar” e inserire all’interno tutti i widget che devono essere visualizzati nella pagina con sidebar personalizzata.
+![immagine7-pagina widget](http://s3.postimg.org/5timax7wj/sidebar_07.jpg)
 6. Per associare la nuova sidebar personalizzata a una pagina, è necessario aprirla e individuare, scorrendo in basso, un nuovo mega box chiamato “Pasw Sidebar” con all’interno un selettore preimpostato su “Barra laterale (DX)”.
     Questo Mega box è stato generato automaticamente al momento dell’attivazione del
 modulo.
+![immagine8-il meta box](http://s11.postimg.org/ugbje0a7n/sidebar_08.jpg)
 7. Scorrere il selettore, selezionare il nome della sidebar personalizzata “La mia Sidebar” e aggiornare la pagina.
+![immagine9-selettore sidebar](http://s1.postimg.org/ns8xa16kv/sidebar_09.jpg)
 8. Portarsi in visualizzazione pagina per notare come la rightsidebar di default, sia stata sostituita con i contenuti della sidebar personalizzata “La mia Sidebar”.
 9. Ripetere la procedura dal punto 6, se si vuole associare la stessa sidebar ad altre pagine. Ripetere invece la procedura dal punto 2 se si ha la necessità di generarne una nuova.
 
