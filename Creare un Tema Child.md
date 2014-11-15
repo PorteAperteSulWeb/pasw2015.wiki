@@ -97,8 +97,12 @@ Vedi immagini
 ##Proviamo adesso a fare una modifica …
 Per modificare il nostro tema dobbiamo capire dove intervenire e qui ci viene in aiuto, il componente Firebug, se utilizziamo Firefox (altrimenti in GoogleChrome “Strumenti per sviluppatori”)
 ![](http://i57.tinypic.com/2mqn60w.png)
+
 Adesso spostiamoci nell’editor del tema child> foglio di style.css modificato:
 ![](http://i60.tinypic.com/5ppouc.png)
+Questo il risultato ottenuto ho utilizzato, colori di “dubbio” gusto ma semplicemente per notare la differenza :)
+![](http://i62.tinypic.com/345l7xg.png)
+
 ##Il tema child ha la priorità!
 Se scriviamo una istruzione CSS nel foglio di stile del tema child, questa sovrascrive
 l’eventuale istruzione analoga presente nel foglio di stile originale. Lo stesso per i file
