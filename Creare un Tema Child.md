@@ -41,8 +41,9 @@ commentate del file:
 `Template: pasw2015 (importante)`  
 `Version: 0.1`  
 `*/`  
-`@import url("../pasw2015/style.css"); (attenzione: digitare i punti e punto e virgola )`  
-
+`@import url("../pasw2015/style.css"); (attenzione: digitare i punti e punto e virgola )` 
+Riporto immagine del file .css 
+![Foglio di style.css](http://i57.tinypic.com/30j049j.png)
 Ricapitolando: La prima parte commentata ( /* …. */ ) fornisce a WordPress le
 informazioni riguardanti il nuovo tema, come la descrizione, l’autore e altre cose.
 La riga importante della prima parte è quella che inizia con Template, con la quale si
