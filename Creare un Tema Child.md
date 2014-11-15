@@ -89,6 +89,12 @@ genitore deve rimanere integro) nella directory “child” il file che vogliamo
 il quale verrà utilizzato in sostituzione di quello originale. Quindi, immaginando di
 voler personalizzare header e footer non faremo altro che copiare header.php e
 footer.php del template genitore ed inserire i due files nella cartella “child”.
+
+Vedi immagini
+![](http://i62.tinypic.com/wqykc1.png)
+
+![](http://i58.tinypic.com/dy4tb4.png)
+
 ##Il tema child ha la priorità!
 Se scriviamo una istruzione CSS nel foglio di stile del tema child, questa sovrascrive
 l’eventuale istruzione analoga presente nel foglio di stile originale. Lo stesso per i file
