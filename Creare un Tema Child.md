@@ -64,6 +64,8 @@ A questo punto possiamo attivare il nuovo tema child, se non abbiamo sbagliato
 niente nell’intestazione del file style.css ce lo troveremo tra i temi disponibili, con il
 nome e la descrizione che abbiamo indicato. Non ci sarà nessuna immagine di
 anteprima, ma è normale e non è un problema funzionale.
+![](http://i62.tinypic.com/2u3xxg1.png)
+
 Se proprio volessimo, per averla occorre mettere un file immagine chiamato
 screenshot.png (una immagine di dimensioni 300 x 250 pixel) nella cartella del tema
 child. È possibile copiare quella del tema originale, o farne una personalizzata.
