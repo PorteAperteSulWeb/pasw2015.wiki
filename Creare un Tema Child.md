@@ -46,12 +46,14 @@ commentate del file:
 Riporto immagine del file .css 
 
 ![](http://i57.tinypic.com/30j049j.png)
-Ricapitolando: La prima parte commentata ( /* …. */ ) fornisce a WordPress le
+**Ricapitolando**: La prima parte commentata ( /* …. */ ) fornisce a WordPress le
 informazioni riguardanti il nuovo tema, come la descrizione, l’autore e altre cose.
 La riga importante della prima parte è quella che inizia con Template, con la quale si
 va ad indicare il tema che vogliamo utilizzare come genitore. Deve corrispondere al
 nome della cartella del tema in questione ed è importante rispettare
 maiuscole/minuscole del nome della cartella (generalmente tutta in minuscolo).
+![](http://i57.tinypic.com/2znnwud.png)
+
 L’ultima riga è un’istruzione di caricamento CSS vera e propria. È importante, e dice al
 tema figlio di caricare tutto il file CSS del tema originale, grazie al percorso indicato
 tra le parentesi tonde. Questo percorso è valido per qualsiasi installazione di
