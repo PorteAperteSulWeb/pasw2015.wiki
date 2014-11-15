@@ -69,6 +69,7 @@ anteprima, ma è normale e non è un problema funzionale.
 Se proprio volessimo, per averla occorre mettere un file immagine chiamato
 screenshot.png (una immagine di dimensioni 300 x 250 pixel) nella cartella del tema
 child. È possibile copiare quella del tema originale, o farne una personalizzata.
+Ecco come si presenterebbe
 ![](http://i61.tinypic.com/x1g5ly.png)
 ##Modificare un thema child per WordPress!
 Così com’è, il nuovo tema è una copia precisa del tema genitore. Se così non fosse
