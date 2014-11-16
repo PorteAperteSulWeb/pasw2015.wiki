@@ -25,3 +25,10 @@ Alcuni plugin come Display Widget o Widget Logic svolgono un compito analogo. In
 Al contrario, se l'obbiettivo è quello di mostrare o nascondere pochi widget su gruppi di visualizzazioni (es. pagine, categorie,...), allora i 2 plugin precedenti potrebbero essere una scelta migliore.
 
 ### Tassonomia destinatari
+Questa funzione genera una tassonomia personalizzata denominata “Utenti” e permette di associare le pagine e gli articoli ad una tipologia di utenza a scelta tra Docenti, Alunni, Genitori, Personale ATA. Gli archivi dei contenuti si possono visualizzare all’interno di una pagina attraverso shortcode.
+Esempi di shortcode:
+[destinatari tipo="post,page" utente="alunni" numero="5" anno="2014" link="" ordine="date"]
+[destinatari tipo="" utente="alunni" numero="5" anno="" link="" ordine="date"]
+[destinatari tipo="page" utente="alunni" numero="5" anno="" link="" ordine="date"]
+[destinatari tipo="page" utente="Personale ATA" numero="5" anno="" link="" ordine=""]
+[destinatari tipo="post" utente="alunni" numero="5" anno="2014" link="" ordine="date"]
