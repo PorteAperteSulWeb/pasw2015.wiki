@@ -95,6 +95,103 @@ Riprendendo quindi le nostre prove precedenti, se ad esempio cancelliamo il widg
 
 Allo stesso modo cancellando anche i widget testo dalle aree widget “Home (CX) " e "Sotto home (CX) ", otterremo una sola colonna (Figura 8.)
 
-![immagine8-aree widget a due colonne](http://s2.postimg.org/xknt6ktmx/figura7.jpg)
+![immagine7-aree widget a due colonne](http://s2.postimg.org/xknt6ktmx/figura7.jpg)
 
-![immagine9-aree widget a una colonna](http://s18.postimg.org/95x1lpvmx/figura8.jpg)
+![immagine8-aree widget a una colonna](http://s18.postimg.org/95x1lpvmx/figura8.jpg)
+
+##3. I WIDGET DI PASW 2015
+
+###3.1 IL WIDGET CATEGORIE
+
+Nella pagina dei widget di WordPress, nella zona dedicata ai widget disponibili, troviamo un nuovo widget chiamato “PASW @ Categorie”.
+
+![immagine9-il widget categorie](http://s26.postimg.org/cdn9y08pl/figura9.jpg)
+
+Sviluppato appositamente per Pasw 2015, questo widget consente di filtrare qualsiasi categoria presente nel nostro sito e di visualizzarne il risultato in una o più aree widget disponibili. Per questo tipo di contenuti, si preferisce, in genere, utilizzare la seconda fascia.
+
+Proviamo a inserire, per esempio, “PASW@Categorie” nell’area widget “Home (SX) ”, ci sarà chiesto di compilare alcuni campi necessari per il suo corretto funzionamento.
+
+**Titolo**: Il titolo del widget (es. “Ultime News”)
+
+**Numero post visualizzati**: Quanti articoli visualizzare in colonna (es. “3”.)
+
+**Categoria**: Selezionare dalla lista la categoria da visualizzare (es. “News”.)
+
+**Mostra anteprima testuale**: spuntare se si desidera visualizzare il riassunto altrimenti saranno visualizzati solo data e titolo dell’articolo.
+
+**Mostra immagine in evidenza**: Spuntare se si desidera visualizzare l’immagine in evidenza associata al singolo articolo. (Maggiori informazioni al capitolo 4)
+
+**Allinea testo centralmente**: Spuntare se si desidera avere il testo centrale altrimenti sarà allineato a sinistra.
+
+**Importante**: Nel caso in cui sia stata eseguita la migrazione da Pasw 2013, nella lista del campo “**Categoria**” saranno presenti tutte le categorie ereditate dalla versione precedente. Per un nuovo sito invece, prima di poter utilizzare il widget “**PASW@Categorie**”, è necessario aver prodotto degli articoli associati a categorie.
+
+Dopo aver compilato tutti i campi necessari, fare clic su “Salva” per salvare le impostazioni.
+
+![immagine10-il widget pasw@categorie nell'area widget Home(Sx)](http://s26.postimg.org/rnrqixtll/figura10.jpg)
+
+Di seguito, il risultato ottenuto con le impostazioni in Figura 10.
+
+![immagine11-esempio risultato](http://s26.postimg.org/50chcse1l/figura11.jpg)
+
+Il widget PASW@Categorie può essere inserito e incolonnato all’interno delle aree widget più volte secondo le categorie da filtrare.
+
+###3.2 ALCUNI ESEMPI
+
+Anche per i widget nella seconda e terza fascia, curiosiamo attraverso i siti Pasw 2015 della comunità per vedere come i nostri amici le utilizzano.
+
+**Candida Zappacosta** ha preferito per la sua seconda fascia, una visualizzazione a tre colonne. In ciascuna, ha inserito un widget **PASW@Categorie** con il campo **categoria** settato rispettivamente a “In Evidenza”, “News”, “Circolari”. Il numero post da visualizzare è impostato a 10, le altre opzioni non sono state spuntate, in modo da visualizzare, per ciascun articolo, solamente la data e il titolo.
+
+Per la terza fascia utilizza tre colonne, inserendo per ciascuna, il widget nativo di WordPess “RSS”. In questo modo nella sua homepage saranno visualizzati automaticamente i Feed rilasciati da “Orizzonte Scuola”, “Educazione &Scuola”, “La Repubblica Scuola”.
+
+![immagine12-esempio Candida Zappacosta](http://s26.postimg.org/xr9b2ujvd/figura12.jpg)
+
+[vedi il sito di Candida Zappacosta](http://comprensivo3chieti.gov.it/)
+
+**Andrea Smith**, nel suo sito prova, utilizza una soluzione completamente diversa e interessante. Con uno sguardo nostalgico a Pasw 2013, ci aiuta a capire meglio le potenzialità dell’introduzione delle **aree widget**. Infatti, per la seconda fascia, utilizza due colonne, diversificandole completamente nei contenuti.
+
+Nell’area widget “**Home (SX)**” sfrutta pienamente le proprietà del widget “Testo” di WordPess che consente di inserire tag HTML. Ne possiamo individuare ben tre incolonnati, ciascuno con stili, formattazione e immagini diverse.
+
+Per l’area widget di destra, utilizza invece due widget “**PASW@Categoria**” che visualizzano rispettivamente, le categorie “News” e “Notizie Genitori Studenti”. Per ciascuno, Il numero dei post è  impostato a 4, il campo “**Mostra anteprima testuale**” è stato spuntato per far visualizzare il breve riassunto.
+
+La terza fascia utilizza il widget “RSS” inserito in ciascuna delle aree widget.
+
+![immagine13-esempio Andrea Smith](http://s26.postimg.org/5i7msn3mh/figura13.jpg)
+
+[vedi il sito di Andrea Smith](http://smitterson.altervista.org/wordpress/)
+
+###3.3 I WIDGET DEI PLUGIN
+
+Se nel nostro tema attiviamo alcuni plugin indispensabili per il sito scolastico, come ad esempio, quelli realizzati da **Marco Milesi** e **Ignazio Scimone**, noteremo che tra i widget disponibili, oltre al già citato **PASW@Categorie** se ne aggiungeranno altri, anche in questo caso, appositamente sviluppati per essere utilizzati nelle **aree widget**.
+
+Possiamo individuarne qualcuno nella Figura 14.
+
+![immagine14-i widget dei plugin](http://s26.postimg.org/a5doueqzd/figura14.jpg)
+
+Il funzionamento è molto intuitivo e del tutto simile a **PASW@Categorie**. Una volta inseriti nelle aree widget, bisogna compilare i campi e salvare.
+
+Possiamo vederne alcuni in azione nella homepage del sito di **Giorgio Galli**, Figura 15.
+
+![immagine15-Esempio Giorgio Galli](http://s26.postimg.org/6zt3478d5/figura15.jpg)
+
+[Vedi il sito di Giorgio Galli](http://www.ic2nova.gov.it/)
+
+##4. IMMAGINI IN EVIDENZA
+
+###4.1 A COSA SERVONO
+
+Altra novità introdotta con la nuova versione del tema, è l’attivazione della funzione di WordPress ”Immagine in evidenza”. La sua utilizzazione, ci consente di associare a un articolo una specifica immagine che sarà
+richiamata ogni qualvolta, si visualizza l’articolo stesso.
+
+###4.2 UTILIZZO
+
+* Aprire l’articolo al quale si vuole associare l’immagine.
+* Scorrere verso il basso per individuare sulla destra il Mega box “Immagine in evidenza”.
+* Fare clic su “Imposta l’immagine in evidenza”.
+* Caricare o selezionare dalla libreria un’immagine e fare clic sul pulsante “Imposta l’immagine in evidenza”.
+* Aggiornare l’articolo.
+
+È possibile vedere un esempio del risultato riferito al widget PASW@Categorie in Figura 11.
+
+##5. CONCLUSIONI
+
+In questo Tutorial sono state prese in esame le novità introdotte nella Homepage di Pasw 2015, focalizzando l’attenzione, in modo particolare, sul contenitore (lo spazio dei contenuti in mezzo le due sidebar SX e DX). Volutamente, quindi, si è evitato di approfondire altri elementi quali, la testata, il footer, le sidebar. Questi elementi fanno parte della struttura generale del tema e forse è meglio approfondirli in un prossimo tutorial.
