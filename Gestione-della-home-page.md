@@ -1,7 +1,5 @@
 Guida a cura di Guido Spanti
 
-_in fase di redazione_
-
 ##1. INTRODUZIONE
 
 ###1.1 HOMEPAGE FLESSIBILE
