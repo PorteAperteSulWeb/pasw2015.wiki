@@ -26,7 +26,9 @@ Al contrario, se l'obbiettivo è quello di mostrare o nascondere pochi widget su
 
 ### Tassonomia destinatari
 Questa funzione genera una tassonomia personalizzata denominata “Utenti” e permette di associare le pagine e gli articoli ad una tipologia di utenza a scelta tra Docenti, Alunni, Genitori, Personale ATA. Gli archivi dei contenuti si possono visualizzare all’interno di una pagina attraverso shortcode.
-Esempi di shortcode:
+
+####Esempi di shortcode:
+
 [destinatari tipo="post,page" utente="alunni" numero="5" anno="2014" link="" ordine="date"]
 [destinatari tipo="" utente="alunni" numero="5" anno="" link="" ordine="date"]
 [destinatari tipo="page" utente="alunni" numero="5" anno="" link="" ordine="date"]
