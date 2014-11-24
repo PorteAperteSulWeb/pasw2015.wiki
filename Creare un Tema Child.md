@@ -1,6 +1,8 @@
 Riportiamo l'ottimo lavoro che Caterina Toccafondi ha pubblicato nel gruppo Facebook "Siti scolastici" per la creazione del tema child.
 Un grazie quindi per il prezioso contributo che per maggior fruibilità viene ripreso in questo spazio.
+
 ##Introduzione
+
 I temi child permettono di personalizzare un tema senza dover modificare il tema
 originale.
 Il tema child deve contenere tutti i file che andremo a copiare dal tema originale e che
@@ -24,10 +26,12 @@ tema originario per ripristinare l’operatività del sito, non compromettendone
 l’efficienza.
 ##La cartella per il nuovo tema child.
 Creare la cartella in locale e poi trasferirla via ftp dove solitamente ci sono i temi di WordPress, ossia wp-content/themes, per comodità dare un nome alla cartella che riporti al nome del tema che vogliamo utilizzare come tema genitore più il suffisso -child, quindi nel nostro caso pasw2015-child
+
 ##Il primo file del nuovo tema child.
 La prima cosa da fare nella cartella del nuovo tema è la creazione del file style.css. Si
 potrebbe tranquillamente fare una copia dello stesso file del tema genitore, oppure
 potrebbe essere più comodo partire da un file vuoto e riportare solo la modifica.
+
 ##Struttura di base del file style.css nel tema child
 Il file style.css è fondamentale, oltre a definire i CSS del nuovo tema, fornisce a
 WordPress tutte le informazioni necessarie per fargli capire che il tema che stiamo
