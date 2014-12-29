@@ -29,7 +29,7 @@ controllo: Bacheca → Utenti [1] → User Role Editor [2]
 Prima di procedere con la creazione dei ruoli si consiglia di lavorare su quelle che Wordpress chiama Capabilities ovvero Capacità o Permessi, ossia l'autorizzazione che un utente appartenente ad un determinato gruppo o ruolo ha di compiere determinate azioni. Dobbiamo quindi aggiungere delle nuove capability, che torneranno utili in un secondo momento, per la visualizzazione dei widget in modo selettivo e dettagliato.
 
 Per aggiungere una nuova capability, all'interno dell'area di gestione dei ruoli, premere sul pulsante
-Add Capability[3] (funzionalità)
+Add Capability [3] (funzionalità)
 
 Al fine di avere delle capability chiare e parlanti (leggendo il loro nome viene subito alla mente
 l'azione che permettono di svolgere o dove vengono utilizzate) si consiglia di utilizzare come id
@@ -153,10 +153,11 @@ Vediamo qualche es:
 
 * la stringa che segue fa vedere il widget solo se la pagina è area-riservata e l'utente rientra nei gruppi con capability read_area_ris_doc_primaria o read_area_ris_doc_secondaria (create e assegnate in precedenza ai gruppi docenti-primaria o docenti secondaria)
 
-    current_user_can('read_area_ris_doc_primaria')||current_user_can('read_area_ris_doc_secondaria')||is_page('area-riservata')
+    `current_user_can('read_area_ris_doc_primaria')||current_user_can('read_area_ris_doc_secondaria')||is_page('area-riservata')`
 
 * la stringa che segue invece fa vedere il widget solo se la pagina è area-riservata e l'utente rientra nei gruppi con capability read_area_ris_ata pesonale ata
-    current_user_can('read_area_ris_ata')||is_page('area-riservata')
+
+`current_user_can('read_area_ris_ata')||is_page('area-riservata')`
 
 Grazie a questa configurazione è possibile fare un' area riservata dinamica dai contenuti variabili a seconda del login eseguito.
 
