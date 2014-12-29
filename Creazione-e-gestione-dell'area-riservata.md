@@ -1,4 +1,5 @@
-##Creare un'area riservata grazie ai plugin User Role Editor e User Access Manager (di Christian Ghellere)
+##Creare un'area riservata grazie ai plugin User Role Editor e User Access Manager
+###(di Christian Ghellere)
 In questo mini tutorial verrà spiegato come creare una area riservata con l'ausilio dei plugin **User Role Editor** (autore Vladimir Garagulya), **User Access Manager** (autore Alexander Schneider) e **Widget Logic** (autore Alan Trewartha).
 Grazie ai primi due plugin si gestirà la riservatezza, mentre il terzo tornerà utile per la gestione della visualizzazione dei contenuti nell'area riservata.
 Tutto il tutorial è scritto al fine di creare una area riservata per un sito scolastico che utilizza il template Pasw2015. Per avere un tutorial con delle spiegazioni passo a passo, si ipotizza la creazione di un'area riserva per un Istituto Comprensivo, costituito da una Scuola Primaria e una Scuola Secondaria.
@@ -127,10 +128,10 @@ Si procede a questo punto con la creazione della struttura delle categorie artic
 
 Per l'area riservata del nostro istituto di esempio si può ipotizzare una struttura simile:
 * Area Riservata (categoria madre)
-** notizie (categoria figlia utile ai docenti di entrambi i gradi e al personale ata)
-** dsa (categoria figlia utile ai docenti di entrambi i gradi)
-** stranieri (categoria figlia utile ai docenti di entrambi i gradi)
-** aggiornamento (categoria figlia utile ai docenti di entrambi i gradi)
+  * notizie (categoria figlia utile ai docenti di entrambi i gradi e al personale ata)
+  * dsa (categoria figlia utile ai docenti di entrambi i gradi)
+  * stranieri (categoria figlia utile ai docenti di entrambi i gradi)
+  * aggiornamento (categoria figlia utile ai docenti di entrambi i gradi)
 
 La creazione della categoria madre e delle sue figlie non presenta nulla di particolare, è solo necessario fare attenzione alla parte **Set up user groups**: in questa zona è possibile assegnare una gruppo di default per la categoria (questo gruppo imposta la riservatezza che verrà assegnata in modo automatico a tutti gli articoli appartenenti alla categoria).
 
