@@ -1,10 +1,11 @@
 ##Creare un'area riservata grazie ai plugin User Role Editor e User Access Manager (di Christian Ghellere)
-In questo mini tutorial verrà spiegato come creare una area riservata con l'ausilio dei plugin User Role Editor (autore Vladimir Garagulya), User Access Manager (autore Alexander Schneider) e Widget Logic (autore Alan Trewartha).
+In questo mini tutorial verrà spiegato come creare una area riservata con l'ausilio dei plugin **User Role Editor** (autore Vladimir Garagulya), **User Access Manager** (autore Alexander Schneider) e **Widget Logic** (autore Alan Trewartha).
 Grazie ai primi due plugin si gestirà la riservatezza, mentre il terzo tornerà utile per la gestione della visualizzazione dei contenuti nell'area riservata.
 Tutto il tutorial è scritto al fine di creare una area riservata per un sito scolastico che utilizza il template Pasw2015. Per avere un tutorial con delle spiegazioni passo a passo, si ipotizza la creazione di un'area riserva per un Istituto Comprensivo, costituito da una Scuola Primaria e una Scuola Secondaria.
 ###1. Installazione plugin
 La prima operazione da eseguire è l'installazione dei plugin sopra citati:
-dall'area di amministrazione in bacheca selezionare il menù plugin voce aggiungi nuovo.
+dall'area di amministrazione in bacheca selezionare il **menù plugin** voce **aggiungi nuovo**.
+![immagine 01](http://s26.postimg.org/f5cakqx09/ar_01.png)
 Nella videata che comparirà, in alto a destra, c'è il campo ricerca: inserire il nome del primo plugin e confermare (es. User Role Editor).
 Individuare il plugin nei risultati della ricerca e procedere con la sua installazione attraverso il pulsante installa adesso.
 Terminata l'installazione procedere con l'attivazione del plugin.
