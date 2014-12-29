@@ -217,3 +217,7 @@ Vediamo qualche es:
 Grazie a questa configurazione è possibile fare un' area riservata dinamica dai contenuti variabili a seconda del login eseguito.
 
 Si ringrazia **Renata Durighello** l'aiuto dato nella formattazione del tutorial
+
+![Immagine Licenza] (http://s26.postimg.org/bjk9dbus5/licenza.png)
+
+Quest'opera è distribuita con Licenza [Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale](http://creativecommons.org/licenses/by-nc-sa/4.0/)
