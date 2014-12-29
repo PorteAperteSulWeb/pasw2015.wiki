@@ -57,7 +57,7 @@ Completare l'installazione inserendo i dati richiesti.
 ### Cancellazione pagina di esempio del sito wordpress
 * Pagine-->Tutte le pagine, cercare la “Pagina di esempio.” e cliccare su cestina.
 
-### Cancellazione pagina di esempio del sito wordpress
+### Cancellazione articolo di esempio del sito wordpress
 * Articoli-->Tutte gli articoli cercare “Ciao mondo!” e cliccare su cestina.
 
 ### Attivazione opzione “Riassunto”
