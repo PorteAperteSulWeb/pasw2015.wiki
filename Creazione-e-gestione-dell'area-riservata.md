@@ -208,11 +208,11 @@ Grazie al plugin e alle due stringhe utilizzate in precedenza è stato possibile
 Vediamo qualche es:
 
 * la stringa che segue fa vedere il widget solo se la pagina è _area-riservata_ e l'utente rientra nei gruppi con capability _read_area_ris_doc_primaria_ o _read_area_ris_doc_secondaria_ (create e assegnate in precedenza ai gruppi _docenti-primaria_ o _docenti secondaria_)
-    `current_user_can('read_area_ris_doc_primaria')||current_user_can('read_area_ris_doc_secondaria')||is_page('area-riservata')`
+    `(current_user_can('read_area_ris_doc_primaria')||current_user_can('read_area_ris_doc_secondaria'))&&is_page('area-riservata')`
 
 * la stringa che segue invece fa vedere il widget solo se la pagina è _area-riservata_ e l'utente rientra nei gruppi con capability _read_area_ris_ata_ personale ata
 
-    `current_user_can('read_area_ris_ata')||is_page('area-riservata')`
+    `current_user_can('read_area_ris_ata')&&is_page('area-riservata')`
 
 Grazie a questa configurazione è possibile fare un' area riservata dinamica dai contenuti variabili a seconda del login eseguito.
 
