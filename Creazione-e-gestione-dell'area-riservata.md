@@ -221,7 +221,7 @@ Grazie a questa configurazione è possibile fare un' area riservata dinamica dai
 
 Si precisa che conoscendo l'url esatto di un allegato questo sarà comunque raggiungibile, anche se inserito all'interno di un documento protetto.
 
-Si ringrazia **Renata Durighello** l'aiuto dato nella formattazione del tutorial
+Si ringrazia **Renata Durighello** per l'aiuto dato nella formattazione del tutorial
 
 ![Immagine Licenza] (http://s26.postimg.org/bjk9dbus5/licenza.png)
 
