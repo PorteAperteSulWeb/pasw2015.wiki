@@ -2,6 +2,9 @@
 ###(di Christian Ghellere)
 In questo mini tutorial verrà spiegato come creare una area riservata con l'ausilio dei plugin **User Role Editor** (autore Vladimir Garagulya), **User Access Manager** (autore Alexander Schneider) e **Widget Logic** (autore Alan Trewartha).
 Grazie ai primi due plugin si gestirà la riservatezza, mentre il terzo tornerà utile per la gestione della visualizzazione dei contenuti nell'area riservata.
+
+**N.B. Si informa che modificare i ruoli è una operazione delicata e un eventuale errore potrebbe creare dei problemi nel corretto funzionamento del sito. Si invita pertanto di fare molta attenzione e per i meno pratici di wordpress effettuare solo quanto descritto in questo tutorial.**
+
 Tutto il tutorial è scritto al fine di creare una area riservata per un sito scolastico che utilizza il template Pasw2015. Per avere un tutorial con delle spiegazioni passo a passo, si ipotizza la creazione di un'area riserva per un Istituto Comprensivo, costituito da una Scuola Primaria e una Scuola Secondaria.
 ###1. Installazione plugin
 La prima operazione da eseguire è l'installazione dei plugin sopra citati:
@@ -215,6 +218,8 @@ Vediamo qualche es:
     `current_user_can('read_area_ris_ata')&&is_page('area-riservata')`
 
 Grazie a questa configurazione è possibile fare un' area riservata dinamica dai contenuti variabili a seconda del login eseguito.
+
+Si precisa che conoscendo l'url esatto di un allegato questo sarà comunque raggiungibile, anche se inserito all'interno di un documento protetto.
 
 Si ringrazia **Renata Durighello** l'aiuto dato nella formattazione del tutorial
 
