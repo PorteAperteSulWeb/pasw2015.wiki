@@ -38,3 +38,5 @@ Questa funzione genera una tassonomia personalizzata denominata “Utenti” e p
 [destinatari tipo="page" utente="Personale ATA" numero="5" anno="" link="" ordine=""]
 
 [destinatari tipo="post" utente="alunni" numero="5" anno="2014" link="" ordine="date"]
+
+[destinatari tipo="post" utente="docenti" numero="5" anno="" link="Leggi tutte le novità per docenti" ordine="date" riassunto="si" immagine="si"]
