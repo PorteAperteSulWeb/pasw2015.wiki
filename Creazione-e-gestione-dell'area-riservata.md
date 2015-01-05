@@ -226,3 +226,6 @@ Si ringrazia **Renata Durighello** per l'aiuto dato nella formattazione del tuto
 ![Immagine Licenza] (http://s26.postimg.org/bjk9dbus5/licenza.png)
 
 Quest'opera è distribuita con Licenza [Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+##Videotutorial, Youtube
+* [Creazione e gestione dell'area riservata](https://www.youtube.com/watch?v=sg9iALh71YI), a cura di Christian Ghellere
