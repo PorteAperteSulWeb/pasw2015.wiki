@@ -193,3 +193,6 @@ richiamata ogni qualvolta, si visualizza l’articolo stesso.
 ##5. CONCLUSIONI
 
 In questo Tutorial sono state prese in esame le novità introdotte nella Homepage di Pasw 2015, focalizzando l’attenzione, in modo particolare, sul contenitore (lo spazio dei contenuti in mezzo le due sidebar SX e DX). Volutamente, quindi, si è evitato di approfondire altri elementi quali, la testata, il footer, le sidebar. Questi elementi fanno parte della struttura generale del tema e forse è meglio approfondirli in un prossimo tutorial.
+
+##6. Videotutorial, dal canale pasw di Youtube
+* [pasw2015 home page](http://www.youtube.com/watch?v=7eFYR6qiYfU), a cura di Alberto Ardizzone
