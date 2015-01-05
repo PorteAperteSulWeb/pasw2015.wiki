@@ -7,7 +7,7 @@ Grazie ai primi due plugin si gestirà la riservatezza, mentre il terzo tornerà
 
 Tutto il tutorial è scritto al fine di creare una area riservata per un sito scolastico che utilizza il template Pasw2015. Per avere un tutorial con delle spiegazioni passo a passo, si ipotizza la creazione di un'area riserva per un Istituto Comprensivo, costituito da una Scuola Primaria e una Scuola Secondaria.
 Indice
-[[1. Installazione plugin|1. Installazione plugin]]
+[[1. Installazione plugin|Creazione-e-gestione-dell%27area-riservata#1-installazione-plugin]]
 
 ###1. Installazione plugin
 La prima operazione da eseguire è l'installazione dei plugin sopra citati:
