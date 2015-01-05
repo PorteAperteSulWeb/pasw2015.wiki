@@ -2,7 +2,7 @@ Guida a cura di Riccardo Boccaccio
 # Pasw 2015: Installazione da zero con file xml
 Installazione da zero del sito su modello della comunità di pratica Porteapertesulweb, CMS Wordpress, tema pasw2015 versione 1.2 di Marco Milesi con contenuti gentilmente concessi in formato xml da Renata Durighello e importati nel sito tramite plugin _WordPress Importer_
 
-## Prerequisiti:
+## Prerequisiti
 * Spazio web, database Mysql disponibile e software per il trasferimento dei file via ftp (consiglio FileZilla)
 
 ### Installare wordpress
@@ -79,3 +79,6 @@ di Marco Milesi
 altre soluzioni degli stessi
 * [http://wpgov.it/](http://wpgov.it/)
 * [http://plugin.sisviluppo.info/](http://plugin.sisviluppo.info/)
+
+##Video tutorial, dal canale pasw di Youtube
+* [http://www.youtube.com/watch?v=8aWtkf3zd-Q](Installazione da zero)
