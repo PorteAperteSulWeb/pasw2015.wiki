@@ -81,4 +81,4 @@ altre soluzioni degli stessi
 * [http://plugin.sisviluppo.info/](http://plugin.sisviluppo.info/)
 
 ##Video tutorial, dal canale pasw di Youtube
-* [http://www.youtube.com/watch?v=8aWtkf3zd-Q](Installazione da zero)
+* [Installazione da zero](http://www.youtube.com/watch?v=8aWtkf3zd-Q), a cura di Alberto Ardizzone
