@@ -6,6 +6,9 @@ Grazie ai primi due plugin si gestirà la riservatezza, mentre il terzo tornerà
 **N.B. Si informa che modificare i ruoli è una operazione delicata e un eventuale errore potrebbe creare dei problemi nel corretto funzionamento del sito. Si invita pertanto di fare molta attenzione e per i meno pratici di wordpress effettuare solo quanto descritto in questo tutorial.**
 
 Tutto il tutorial è scritto al fine di creare una area riservata per un sito scolastico che utilizza il template Pasw2015. Per avere un tutorial con delle spiegazioni passo a passo, si ipotizza la creazione di un'area riserva per un Istituto Comprensivo, costituito da una Scuola Primaria e una Scuola Secondaria.
+Indice
+[[1. Installazione plugin|1. Installazione plugin]]
+
 ###1. Installazione plugin
 La prima operazione da eseguire è l'installazione dei plugin sopra citati:
 dall'area di amministrazione in bacheca selezionare il **menù plugin** voce **aggiungi nuovo**.
