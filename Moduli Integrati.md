@@ -31,12 +31,12 @@ Questa funzione genera una tassonomia personalizzata denominata “Utenti” e p
 
 1. **tipo**        puo' assumere i valuri post o page – filtra il risultato per la tipologia 
 2. **utente**      puo' assumere uno dei valori presenti nella tabella articoli → utenti	 
-3. **numero**      inserire numero di articoli da visualizzare (** opzione attiva solo con tipo="post"**)
+3. **numero**      inserire numero di articoli da visualizzare (**opzione attiva solo con tipo="post"**)
 4. **anno**        filtra i documenti per anno, se vuoto tutti
 5. **link**        puo' assumere valore si/no – visualizza o meno il link tutti i contenuti per ..
 6. **ordine**
-7. **riassunto**   puo' assumere valore si/no – visualizza o meno il riassunto 
-8. **immagine**    puo' assumere valore si/no – visualizza o meno l'immagine in evidenza assegnata all'articolo
+7. **riassunto**   puo' assumere valore si/no – visualizza o meno il riassunto (**opzione attiva solo con tipo="post"**)
+8. **immagine**    puo' assumere valore si/no – visualizza o meno l'immagine in evidenza assegnata all'articolo (**opzione attiva solo con tipo="post"**)
 
 ####Esempi di shortcode:
 
