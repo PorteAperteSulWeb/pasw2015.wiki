@@ -6,7 +6,7 @@ Installazione da zero del sito su modello della comunità di pratica Porteaperte
 * Spazio web, database Mysql disponibile e software per il trasferimento dei file via ftp (consiglio FileZilla)
 
 ### Installare wordpress
-* Scaricare (https://it.wordpress.org/wordpress-4.0-it_IT.zip) e inserire via ftp Wordpress 4.0 nel proprio spazio web
+* Scaricare (https://it.wordpress.org/wordpress-4.1.1-it_IT.zip) e inserire via ftp Wordpress 4.1.1-it_IT nel proprio spazio web
 * Scaricare il nuovo tema pasw2015 
 ([https://github.com/PorteAperteSulWeb/pasw2015](https://github.com/PorteAperteSulWeb/pasw2015)), decomprimerlo, rinominare la cartella da pasw2015-master a pasw2015 e inserirla via ftp nella cartella wp-content\themes di wordpress
 * Creare o scegliere un database Mysql da associare al nuovo sito (occorre averne disponibile uno vuoto)
