@@ -39,21 +39,18 @@ realizzando è figlio legittimo di cotanto padre. Tutto avviene nella prime righ
 commentate del file:  
 
 
-`/* Theme Name: Pasw2015 Child (scrivere il nome del tema che si vuole utilizzare-importante)`
-
-`Description: Tema Child per il tema pasw2015(a piacere)`
-`Author: Cate (a piacere :) )`
-
-`Author URL: http://catewp2.altervista.org/ (URL:del sito)`
-
-`Template: pasw2015 (importante)`
-
-`Version: 0.1 `
-`*/ `
+`/*
+Theme Name: Pasw2015 Child (scrivere il nome del tema che si vuole utilizzare-importante)
+Description: Tema Child per il tema pasw2015(a piacere)
+Author: Cate (a piacere :) )
+Author URL: http://catewp2.altervista.org/ (URL:del sito)
+Template: pasw2015 (importante)
+Version: 0.1
+*/ `
 
 Il foglio di stile del tema child sovrascriverà il foglio stile del tema genitore, ma è probabile che vorrete includere il foglio stile del tema genitore. Per fare ciò non si dovrebbe usare la funzione @import (come in precedenza) nel foglio di stile del tema child, ma la funzione
  
-wp_enqueue_style() nel file "functions.php"
+`wp_enqueue_style() `nel file "functions.php"
  
 Dovremmo, quindi, creare questo file nella cartella principale del vostro tema child, ed inserirvi il seguente codice: 
 <?php
