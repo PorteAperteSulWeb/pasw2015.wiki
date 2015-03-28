@@ -52,13 +52,15 @@ Il foglio di stile del tema child sovrascriverà il foglio stile del tema genito
  
 `wp_enqueue_style() `nel file "functions.php"
  
-Dovremmo, quindi, creare questo file nella cartella principale del vostro tema child, ed inserirvi il seguente codice: 
-    `<?php
-    add_action( 'wp_enqueue_scripts', 'enqueue_parent_theme_style' );
-    function enqueue_parent_theme_style() {
-    wp_enqueue_style( 'parent-style', get_template_directory_uri().'/style.css' );
-    }
-    ?>`
+Dovremmo, quindi, creare questo file nella cartella principale del vostro tema child, ed inserirvi il seguente codice:
+
+     `<?php
+     add_action( 'wp_enqueue_scripts', 'enqueue_parent_theme_style' );
+     function enqueue_parent_theme_style() {
+     wp_enqueue_style( 'parent-style', get_template_directory_uri().'/style.css' );
+     }
+     ?>`
+
 Riporto immagine del file .css e del file funtions.php (fare attenzione al salvataggio dei file devono avere la corretta estensione il primo in *css, cioè Cascade Style Sheets; il secondo *php, Hypertext Preprocessor)
 <a href="http://it.tinypic.com?ref=1rdzpx" target="_blank"><img src="http://i57.tinypic.com/1rdzpx.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 <a href="http://it.tinypic.com?ref=2vl8cbc" target="_blank"><img src="http://i60.tinypic.com/2vl8cbc.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
