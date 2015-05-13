@@ -51,3 +51,16 @@ Questa funzione genera una tassonomia personalizzata denominata “Utenti” e p
 [destinatari tipo="post" utente="alunni" numero="5" anno="2014" link="" ordine="date"]
 
 [destinatari tipo="post" utente="docenti" numero="5" anno="" link="" ordine="date" riassunto="si" immagine="si"]
+
+### EU Cookie Law 
+Questa funzione offre la possibilità di visualizzare nel footer delle pagine un banner informativo inerente all'uso dei cookies.
+D.lgs. 196/2003 e a seguito delle modalità semplificate per l’informativa e l’acquisizione del consenso per l’uso dei cookie pubblicata sulla Gazzetta Ufficiale n.126 del 3 giugno 2014 e relativo registro dei provvedimenti n.229 dell’8 maggio 2014.
+
+#### Come funziona
+Una volta attivato, nelle impostazioni di pasw2015 comparirà un nuovo riquadro dove sarà possibile:
+1. inserire il testo descrittivo del banner
+2. inserire le label link e pulsante
+3. assegnare la pagina di riferimento.
+
+#### Alternative
+Molti plugin possono svolgere questo compito in modo analogo. Questo modulo è minimale e facile da configurare.
