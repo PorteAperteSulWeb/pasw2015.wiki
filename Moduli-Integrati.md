@@ -58,8 +58,11 @@ D.lgs. 196/2003 e a seguito delle modalità semplificate per l’informativa e l
 
 #### Come funziona
 Una volta attivato, nelle impostazioni di pasw2015 comparirà un nuovo riquadro dove sarà possibile:
+
 1. inserire il testo descrittivo del banner
+
 2. inserire le label link e pulsante
+
 3. assegnare la pagina di riferimento.
 
 #### Alternative
