@@ -29,7 +29,7 @@ Questa funzione genera una tassonomia personalizzata denominata “Utenti” e p
 
 ####Opzioni shortcode:
 
-1. **tipo**        puo' assumere i valuri post o page – filtra il risultato per la tipologia 
+1. **tipo**        puo' assumere i valori post o page – filtra il risultato per la tipologia 
 2. **utente**      puo' assumere uno dei valori presenti nella tabella articoli → utenti	 
 3. **numero**      inserire numero di articoli da visualizzare 
 4. **anno**        filtra i documenti per anno, se vuoto tutti
@@ -64,6 +64,12 @@ Una volta attivato, nelle impostazioni di pasw2015 comparirà un nuovo riquadro 
 2. inserire le label link e pulsante
 
 3. assegnare la pagina di riferimento.
+
+####Opzioni shortcode:
+
+1. **tipo**        questo campo puo' essere vuoto o assumere il nome del servizio es. youtube
+2. **showbox**     questo campo puo' assumere valore si/no, mostra o nasconde il messaggio di blocco contenuto
+3. **privacy**     questo campo puo' essere vuoto o assumere l'url della pagina privacy del fornitore servizio es. http://link pagina privacy youtube
 
 #### Alternative
 Molti plugin possono svolgere questo compito in modo analogo. Questo modulo è minimale e facile da configurare.
