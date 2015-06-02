@@ -72,7 +72,7 @@ Una volta attivato, nelle impostazioni di pasw2015 comparirà un nuovo riquadro 
 3. **privacy**     questo campo puo' essere vuoto o assumere l'url della pagina privacy del fornitore servizio es. http://link pagina privacy youtube
 
 ##Videotutorial, Youtube
-* [Creazione e gestione dell'area riservata](https://https://www.youtube.com/watch?v=81klU7yEJX8&feature=youtu.be), a cura di Christian Ghellere
+* [Modulo EU Law Cookie](https://www.youtube.com/watch?v=81klU7yEJX8), a cura di Christian Ghellere
 
 #### Alternative
 Come alternativa si consiglia il plugin **EU Cookie Law** (https://wordpress.org/plugins/eu-cookie-law/) aggiornato da Marco Milesi
