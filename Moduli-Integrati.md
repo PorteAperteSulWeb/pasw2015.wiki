@@ -71,5 +71,8 @@ Una volta attivato, nelle impostazioni di pasw2015 comparirà un nuovo riquadro 
 2. **showbox**     questo campo puo' assumere valore si/no, mostra o nasconde il messaggio di blocco contenuto
 3. **privacy**     questo campo puo' essere vuoto o assumere l'url della pagina privacy del fornitore servizio es. http://link pagina privacy youtube
 
+##Videotutorial, Youtube
+* [Creazione e gestione dell'area riservata](https://https://www.youtube.com/watch?v=81klU7yEJX8&feature=youtu.be), a cura di Christian Ghellere
+
 #### Alternative
-Molti plugin possono svolgere questo compito in modo analogo. Questo modulo è minimale e facile da configurare.
+Come alternativa si consiglia il plugin **EU Cookie Law** (https://wordpress.org/plugins/eu-cookie-law/) aggiornato da Marco Milesi
