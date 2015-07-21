@@ -65,6 +65,7 @@ D.lgs. 196/2003 e a seguito delle modalità semplificate per l’informativa e l
 #### Come attivare il modulo
 
 A: creare la pagina inerente alla descrizione estesa dei cookie
+
 B: attivare il modulo da pasw2015 -> moduli
 
 #### Impostazioni
