@@ -1,4 +1,4 @@
-https://www.youtube.com/watch?v=NdrT_yjaCXQ
+[![Video Guida di Alberto Ardizzone](http://img.youtube.com/vi/NdrT_yjaCXQ/0.jpg)](http://www.youtube.com/watch?v=NdrT_yjaCXQ)
 
 Guida a cura di Riccardo Boccaccio
 # Pasw 2015: Installazione da zero con file xml
