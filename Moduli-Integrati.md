@@ -53,23 +53,46 @@ Questa funzione genera una tassonomia personalizzata denominata “Utenti” e p
 [destinatari tipo="post" utente="docenti" numero="5" anno="" link="" ordine="date" riassunto="si" immagine="si"]
 
 ### EU Cookie Law 
-Questa funzione offre la possibilità di visualizzare nel footer delle pagine un banner informativo inerente all'uso dei cookies.
+
+Il 3 giugno 2015 è stato il termine ultimo per mettere in regola i propri siti con la legge denominata comunamente Cookie Law.
+
+Al fine di aiutare gli utenti di pasw è stato creato questo modulo che consente di automatizzare l’implementazione della cookie law, il modulo esegue la creazione di un banner informativo sempre in evidenza, fino all’accettazione dei cookie, e se attivato blocca in via automatica i seguenti code:
+
+iframe – embed - object – script   
+
 D.lgs. 196/2003 e a seguito delle modalità semplificate per l’informativa e l’acquisizione del consenso per l’uso dei cookie pubblicata sulla Gazzetta Ufficiale n.126 del 3 giugno 2014 e relativo registro dei provvedimenti n.229 dell’8 maggio 2014.
 
-#### Come funziona
-Una volta attivato, nelle impostazioni di pasw2015 comparirà un nuovo riquadro dove sarà possibile:
+#### Come attivare il modulo
 
-1. inserire il testo descrittivo del banner
+A: creare la pagina inerente alla descrizione estesa dei cookie
+B: attivare il modulo da pasw2015 -> moduli
 
-2. inserire le label link e pulsante
+#### Impostazioni
 
-3. assegnare la pagina di riferimento.
+Una volta attivato il modulo, sul menù Pasw2015 posto sulla sinistra comparirà una nuova voce di menù, cookie law info, se questa non risulta visibile eseguire un refresh della pagina.
 
-####Opzioni shortcode:
+Entrando nel menù cookie law info è possibile impostare il setting del modulo e nel particolare:
++1. attivare il blocco automatico dei code che possono generare cookie 
++2. attivare l'accettazione dei cookie con la semplice navigazione all'interno del sito (Abilita accetta cookie su click), l'accesso alla pagina informativa estesa dei cookie non comporta l'accettazione dei cookie.
++3. abilitare il pulsante di revoca dei cookie, se abilitato quando si accettano i cookie compare un pulsante di revoca accettazione
++4. assegnare le label dei due pulsanti presenti nel banner
++5. assegnare la pagina della informativa estesa dei cookie
++6. agire sull'aspetto e posizione del banner
++7. assegnare un nome al cookie di accettazione
++8. personalizzare i messaggi delle varie componenti (banner informativa breve – messaggio di blocco in articoli / pagine – messaggio di blocco nei widget [visto che il widget di norma hanno spazio ridotto ho voluto dare la possibilità di inserire un messaggio ridotto])
+
+####Shortcode:
+
+il modulo permette di utilizzare due shortcode
+
+**[cookie] [/cookie]** permette di bloccare il codice all'interno dello shortcode, questo shortcode ha le seguenti opzioni:
 
 1. **tipo**        questo campo puo' essere vuoto o assumere il nome del servizio es. youtube
 2. **showbox**     questo campo puo' assumere valore si/no, mostra o nasconde il messaggio di blocco contenuto
+
 3. **privacy**     questo campo puo' essere vuoto o assumere l'url della pagina privacy del fornitore servizio es. http://link pagina privacy youtube
+
+**[cookie-control]** da inserire di norma nella pagina della informativa estesa, visualizza lo stato dell'accettazione o meno dei cookie e l'eventuale revoca consenso
 
 ##Videotutorial, Youtube
 * [Modulo EU Law Cookie](https://www.youtube.com/watch?v=81klU7yEJX8), a cura di Christian Ghellere
