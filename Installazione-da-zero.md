@@ -85,4 +85,4 @@ altre soluzioni degli stessi
 
 ##Video tutorial, dal canale pasw di Youtube
 * [Installazione da zero](//www.youtube.com/watch?v=8aWtkf3zd-Q), a cura di Alberto Ardizzone
-* [Da Pasw2013 a Pasw2015}(//www.youtube.com/watch?v=NdrT_yjaCXQ), a cura di Alberto Ardizzone
+* [Da Pasw2013 a Pasw2015](//www.youtube.com/watch?v=NdrT_yjaCXQ), a cura di Alberto Ardizzone
