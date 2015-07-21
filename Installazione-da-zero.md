@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=NdrT_yjaCXQ
+
 Guida a cura di Riccardo Boccaccio
 # Pasw 2015: Installazione da zero con file xml
 Installazione da zero del sito su modello della comunità di pratica Porteapertesulweb, CMS Wordpress, tema pasw2015 versione 1.4 di Marco Milesi con contenuti gentilmente concessi in formato xml da Renata Durighello e importati nel sito tramite plugin _WordPress Importer_
