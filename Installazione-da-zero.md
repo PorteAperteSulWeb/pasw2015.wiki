@@ -1,6 +1,7 @@
-[![Video Guida di Alberto Ardizzone](http://img.youtube.com/vi/NdrT_yjaCXQ/0.jpg)](http://www.youtube.com/watch?v=NdrT_yjaCXQ)
-
 Guida a cura di Riccardo Boccaccio
+
+Sono disponibili alcuni videotutorial [a fine pagina](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Installazione-da-zero#video-tutorial-dal-canale-pasw-di-youtube)
+
 # Pasw 2015: Installazione da zero con file xml
 Installazione da zero del sito su modello della comunità di pratica Porteapertesulweb, CMS Wordpress, tema pasw2015 versione 1.4 di Marco Milesi con contenuti gentilmente concessi in formato xml da Renata Durighello e importati nel sito tramite plugin _WordPress Importer_
 
@@ -83,4 +84,5 @@ altre soluzioni degli stessi
 * [http://plugin.sisviluppo.info/](http://plugin.sisviluppo.info/)
 
 ##Video tutorial, dal canale pasw di Youtube
-* [Installazione da zero](http://www.youtube.com/watch?v=8aWtkf3zd-Q), a cura di Alberto Ardizzone
+* [Installazione da zero](//www.youtube.com/watch?v=8aWtkf3zd-Q), a cura di Alberto Ardizzone
+* [Da Pasw2013 a Pasw2015}(//www.youtube.com/watch?v=NdrT_yjaCXQ), a cura di Alberto Ardizzone
