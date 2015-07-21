@@ -72,6 +72,7 @@ B: attivare il modulo da pasw2015 -> moduli
 Una volta attivato il modulo, sul menù Pasw2015 posto sulla sinistra comparirà una nuova voce di menù, cookie law info, se questa non risulta visibile eseguire un refresh della pagina.
 
 Entrando nel menù cookie law info è possibile impostare il setting del modulo e nel particolare:
+
 1. attivare il blocco automatico dei code che possono generare cookie
 
 2. attivare l'accettazione dei cookie con la semplice navigazione all'interno del sito (Abilita accetta
