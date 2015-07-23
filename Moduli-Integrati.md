@@ -106,6 +106,7 @@ il modulo permette di utilizzare due shortcode
 
 ##Videotutorial, Youtube
 * [Modulo EU Law Cookie](https://www.youtube.com/watch?v=81klU7yEJX8), a cura di Christian Ghellere
+* [Modulo EU Law Cookie Nuova versione (Pasw2015 v.1.6.3)](https://www.youtube.com/watch?v=3Z4tAZ4CGYI), a cura di Christian Ghellere
 
 #### Alternative
 Come alternativa si consiglia il plugin **EU Cookie Law** (https://wordpress.org/plugins/eu-cookie-law/) aggiornato da Marco Milesi
