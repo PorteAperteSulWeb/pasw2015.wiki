@@ -52,7 +52,10 @@ Verificare:
 * se il monitoraggio è partito (accedere a Google Analytics-in amministrazione-proprietà monitoraggio-"Stato: Ricezione dei dati")
 * nell'account di posta, con il quale ti sei registrato a Google Analytics, siano attivate le app meno sicure
 ![app-meno-sicure](http://i59.tinypic.com/2prvk08.jpg)
-* verificare se sono abilitate le API di Google Analytics: loggarsi con le stesse credenziali alla [Abilitare le API](https://accounts.google.com/ServiceLogin?continue=https://console.developers.google.com/#identifier)
-
-
+* verificare se sono abilitate le API di Google Analytics: 
+-accedere alla [Console di GoogleAPI](https://accounts.google.com/ServiceLogin?continue=https://console.developers.google.com/#identifier)
+-inserire le stesse credenziali utilizzate per accedere a Google Analytics
+-nel menù di sinistra cliccare <strong>APIs & auth</strong> e successivamente su <strong>APIs</strong>
+![console API](http://i62.tinypic.com/bfnuwi.jpg)
+![abilitare le API](http://i58.tinypic.com/9bkqwk.jpg)
 
