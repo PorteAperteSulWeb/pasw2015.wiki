@@ -9,7 +9,7 @@ Ricordarsi  di creare un account google (consiglio di utilizzare uno esclusivo p
 ![registrazione](http://i57.tinypic.com/152fadc.jpg)
 
 Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre,<strong>importante</strong>, aggiungere un nuovo indirizzo oltre quello già presente, in modalità di lettura
-Copia  l'indirizzo trascritto (senza apici) ed incollalo in "gestione utenti" come da immagine
+Copiare  l'indirizzo trascritto (senza apici) ed incollalo in "gestione utenti" come da immagine
 '576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com' 
 ![indirizzo](http://i62.tinypic.com/110dw94.jpg)
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
@@ -30,6 +30,7 @@ Appena la personalizzazione sarà salvata la password verrà criptata ed in caso
 ![](http://i62.tinypic.com/29dv68g.jpg)
 
 A questo punto occorre creare una nuova pagina, nominarla “Statistiche di accessi” o come ritenete più opportuno, e associarla al rispettivo modello “statistiche”
+Nel box della pagina è possibile anche inserire un testo di introduzione, il file statistiche.php è editabile
 ![](http://i58.tinypic.com/2cglgmw.jpg)
 
 Se tutto è andato a buon fine si dovrebbe visualizzare una pagina di refresh con i dati che si aggiornano automaticamente
@@ -37,4 +38,4 @@ Se tutto è andato a buon fine si dovrebbe visualizzare una pagina di refresh co
 
 ##Restituzione di errore
 
-##Come rendere editabile statistiche.php
+
