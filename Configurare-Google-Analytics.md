@@ -31,11 +31,14 @@ Appena la personalizzazione sarà salvata la password verrà criptata ed in caso
 
 A questo punto occorre creare una nuova pagina, nominarla “Statistiche di accessi” o come ritenete più opportuno, e associarla al rispettivo modello “statistiche”
 Nel box della pagina è possibile anche inserire un testo di introduzione, il file statistiche.php è editabile
-![](http://i58.tinypic.com/2cglgmw.jpg)
+![pagina-statistiche](http://i58.tinypic.com/2cglgmw.jpg)
+![statistiche-editabile](http://i58.tinypic.com/2saxo2q.jpg)
+Se tutto è andato a buon fine si dovrebbe visualizzare una pagina di refresh con i dati che si aggiornano automaticamente.Ecco la nuova grafica
 
-Se tutto è andato a buon fine si dovrebbe visualizzare una pagina di refresh con i dati che si aggiornano automaticamente
-![](http://i61.tinypic.com/2uzcscy.jpg)
 
-##Restituzione di errore
+
+##In caso di restituzione di errore
+Verificare:
+* 
 
 
