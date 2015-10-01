@@ -5,12 +5,15 @@ _Questa soluzione potrebbe aumentare il rischio di accessi non autorizzati all'A
 ##Configurare Google Analytics nel tema Pasw2015
 Nel tema Pasw2015 la configurazione di Google Analytics è molto semplice perché nativamente è già tutto predisposto occorre solo personalizzare e capire in caso di restituzione di errore cosa modificare.
 Ricordarsi  di creare un account google (consiglio di utilizzare uno esclusivo per l'accesso a GoogleAnalytics) e di effettuare l’accesso con le credenziali a http://www.google.it/intl/it/analytics/ , procedere con la configurazione inserendo i dati richiesti e l’url del sito da monitorare (come da precedente guida)
+
 *vedi immagine
 ![registrazione](http://i57.tinypic.com/152fadc.jpg)
 
 Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre,<strong>importante</strong>, aggiungere un nuovo indirizzo oltre quello già presente, in modalità di lettura
 Copiare  l'indirizzo trascritto (senza apici) ed incollalo in "gestione utenti" come da immagine
+
 '576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com' 
+
 ![indirizzo](http://i62.tinypic.com/110dw94.jpg)
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
 ![Impostazioni PASW2015](http://i58.tinypic.com/dwcnlg.jpg)
@@ -30,15 +33,25 @@ Appena la personalizzazione sarà salvata la password verrà criptata ed in caso
 ![](http://i62.tinypic.com/29dv68g.jpg)
 
 A questo punto occorre creare una nuova pagina, nominarla “Statistiche di accessi” o come ritenete più opportuno, e associarla al rispettivo modello “statistiche”
-Nel box della pagina è possibile anche inserire un testo di introduzione, il file statistiche.php è editabile
+Nel box della pagina è possibile anche inserire un testo introduttivo, il file statistiche.php è editabile
+
 ![pagina-statistiche](http://i58.tinypic.com/2cglgmw.jpg)
+
 ![statistiche-editabile](http://i58.tinypic.com/2saxo2q.jpg)
-Se tutto è andato a buon fine si dovrebbe visualizzare una pagina di refresh con i dati che si aggiornano automaticamente.Ecco la nuova grafica
+
+Se tutto è andato a buon fine si dovrebbe visualizzare una pagina di refresh con i dati che si aggiornano automaticamente.
+Ecco la nuova grafica
+![pagina-statistiche](http://i59.tinypic.com/21lilbt.jpg)
 
 
 
 ##In caso di restituzione di errore
 Verificare:
-* 
+* ID Vista=non è ID Monitoraggio
+* correttezza della password
+* se il monitoraggio è partito (accedere a Google Analytics-in amministrazione-proprietà monitoraggio-"Stato: Ricezione dei dati"
+* attivare nell'account di posta con il quale ti sei registrato a Google Analytics, siano attivate le app meno sicure
+![app-meno-sicure](http://i59.tinypic.com/2prvk08.jpg)
+* verifica se sono abilitate le API di Google Analytics loggandoti con le stesse credenziali alla [Abilitare le API](https://accounts.google.com/ServiceLogin?continue=https://console.developers.google.com/#identifier)
 
 
