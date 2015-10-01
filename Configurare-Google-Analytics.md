@@ -5,13 +5,16 @@ _Questa soluzione potrebbe aumentare il rischio di accessi non autorizzati all'A
 ##Configurare Google Analytics nel tema Pasw2015
 Nel tema Pasw2015 la configurazione di Google Analytics è molto semplice perché nativamente è già tutto predisposto occorre solo personalizzare e capire in caso di restituzione di errore cosa modificare.
 Ricordarsi  di creare un account google (consiglio di utilizzare uno esclusivo per l'accesso a GoogleAnalytics) e di effettuare l’accesso con le credenziali a http://www.google.it/intl/it/analytics/ , procedere con la configurazione inserendo i dati richiesti e l’url del sito da monitorare (come da precedente guida)
+*vedi immagine
+![registrazione](http://i57.tinypic.com/152fadc.jpg)
 
-Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre,importante, aggiungere un nuovo indirizzo oltre quello già presente, in modalità di lettura
-questo l'indirizzo
-'576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com' (senza apici)
+Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre,<strong>importante</strong>, aggiungere un nuovo indirizzo oltre quello già presente, in modalità di lettura
+Copia  l'indirizzo trascritto (senza apici) ed incollalo in "gestione utenti" come da immagine
+'576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com' 
+![indirizzo](http://i62.tinypic.com/110dw94.jpg)
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
 ![Impostazioni PASW2015](http://i58.tinypic.com/dwcnlg.jpg)
-![registrazione](http://i57.tinypic.com/152fadc.jpg)
+
 Inserire i codici richiesti
 ID Monitoraggio
 ![ID Monitoraggio](http://i62.tinypic.com/vp91lj.jpg)
