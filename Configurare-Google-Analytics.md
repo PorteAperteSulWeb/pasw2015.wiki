@@ -49,9 +49,10 @@ Ecco la nuova grafica
 Verificare:
 * ID Vista=non è ID Monitoraggio
 * correttezza della password
-* se il monitoraggio è partito (accedere a Google Analytics-in amministrazione-proprietà monitoraggio-"Stato: Ricezione dei dati"
-* attivare nell'account di posta con il quale ti sei registrato a Google Analytics, siano attivate le app meno sicure
+* se il monitoraggio è partito (accedere a Google Analytics-in amministrazione-proprietà monitoraggio-"Stato: Ricezione dei dati")
+* nell'account di posta, con il quale ti sei registrato a Google Analytics, siano attivate le app meno sicure
 ![app-meno-sicure](http://i59.tinypic.com/2prvk08.jpg)
-* verifica se sono abilitate le API di Google Analytics loggandoti con le stesse credenziali alla [Abilitare le API](https://accounts.google.com/ServiceLogin?continue=https://console.developers.google.com/#identifier)
+* verificare se sono abilitate le API di Google Analytics: loggarsi con le stesse credenziali alla [Abilitare le API](https://accounts.google.com/ServiceLogin?continue=https://console.developers.google.com/#identifier)
+
 
 
