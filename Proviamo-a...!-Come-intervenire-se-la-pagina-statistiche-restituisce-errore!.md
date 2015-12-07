@@ -19,23 +19,23 @@ accediamo alla dashboard di Google Analytics e verifichiamo (gestione utenti)se 
 Indirizzo email: 576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com
 <img src="http://i63.tinypic.com/maawt2.png" border="0" alt="account-ga"></a>
 Accediamo nuovamente alla bacheca del nostro sito, <strong>disattiviamo il child</strong>, scarichiamo la versione pasw2015-1.6.6 e attiviamola 
-<p><img src="http://i64.tinypic.com/29yqet0.jpg" border="0" alt="aspetto-temi"></a></p>
-<p><img src="http://i66.tinypic.com/wa4pd0.png" border="0" alt="versione-tema"></a></p>
+<p><img src="http://i64.tinypic.com/29yqet0.jpg" border="0" alt="aspetto-temi"></p>
+<p><img src="http://i66.tinypic.com/wa4pd0.png" border="0" alt="versione-tema"></p>
 Andiamo in impostazioni del tema e verifichiamo se sono modificate le impostazioni di Google Analytics, cancelliamo tutti i dati (ID – username-password) memorizzati con le precedenti configurazioni, salviamo!
-<img src="http://i66.tinypic.com/3462mw8.png" border="0" alt="versione1.6.6"></a>
+<p><img src="http://i66.tinypic.com/3462mw8.png" border="0" alt="versione1.6.6"></p>
 A questo punto ritorniamo in “Temi” aggiorniamo nuovamente alla versione 1.6.6-master e attiviamola
-<img src="http://i67.tinypic.com/2zjmbna.png" border="0" alt="aggiornamento-versione"></a>
+<p><img src="http://i67.tinypic.com/2zjmbna.png" border="0" alt="aggiornamento-versione"></p>
  
 Procediamo al corretto inserimento dei dati comparandoli con quelli forniti da Google Analytics al momento della registrazione ( console di amministrazione GA ), in particolare ID-Monitoraggio e ID-Vista. Salviamo il tutto!
  
-<img src="http://i66.tinypic.com/2888s3c.png" border="0" alt="impostazioni-master"></a>
+<p><img src="http://i66.tinypic.com/2888s3c.png" border="0" alt="impostazioni-master"></p>
 Aggiorniamo  la pagina “statistiche” e il monitoraggio sarà visibile con la nuova grafica ( spero :) )
-<img src="http://i67.tinypic.com/29pz1uf.png" border="0" alt="pagina-statistiche"></a>
+<p><img src="http://i67.tinypic.com/29pz1uf.png" border="0" alt="pagina-statistiche"></p>
 Un volta verificato la corretta visualizzazione della pagina, attiviamo qualora fosse presente, il tema-child precedentemente disattivato!  
-<img src="http://i68.tinypic.com/5xjv37.png" border="0" alt="child-attivato"></a>
+<p><img src="http://i68.tinypic.com/5xjv37.png" border="0" alt="child-attivato"></p>
 Se al  momento dell’attivazione del child le statistiche restituissero nuovamente errore basterà tornare in impostazioni del tema e salvare nuovamente i dati inseriti nei campi di configurazione.
-<img src="http://i68.tinypic.com/21ju3pg.png" border="0" alt="salvataggio-impostazioni"></a>
+<p><img src="http://i68.tinypic.com/21ju3pg.png" border="0" alt="salvataggio-impostazioni"></p>
 Sarà possibile anche aggiungere una parte testuale, perché,  a differenza di Pasw2013, la pagina statistiche.php è stata resa editabile: 
-<img src="http://i68.tinypic.com/2hi4glx.png" border="0" alt="pagina-statistiche-testo"></a>
+<p><img src="http://i68.tinypic.com/2hi4glx.png" border="0" alt="pagina-statistiche-testo"></p>
 ottenendo questo risultato:
-<img src="http://i65.tinypic.com/4h2qtx.png" border="0" alt="statistiche-con-testo"></a>
+<p><img src="http://i65.tinypic.com/4h2qtx.png" border="0" alt="statistiche-con-testo"></p>
