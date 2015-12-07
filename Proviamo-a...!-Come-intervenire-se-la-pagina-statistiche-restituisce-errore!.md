@@ -19,8 +19,8 @@ accediamo alla dashboard di Google Analytics e verifichiamo (gestione utenti)se 
 Indirizzo email: 576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com
 <img src="http://i63.tinypic.com/maawt2.png" border="0" alt="account-ga"></a>
 Accediamo nuovamente alla bacheca del nostro sito, <strong>disattiviamo il child</strong>, scarichiamo la versione pasw2015-1.6.6 e attiviamola 
-<img src="http://i64.tinypic.com/29yqet0.jpg" border="0" alt="aspetto-temi"></a>
-<img src="http://i66.tinypic.com/wa4pd0.png" border="0" alt="versione-tema"></a>
+<p><img src="http://i64.tinypic.com/29yqet0.jpg" border="0" alt="aspetto-temi"></a></p>
+<p><img src="http://i66.tinypic.com/wa4pd0.png" border="0" alt="versione-tema"></a></p>
 Andiamo in impostazioni del tema e verifichiamo se sono modificate le impostazioni di Google Analytics, cancelliamo tutti i dati (ID – username-password) memorizzati con le precedenti configurazioni, salviamo!
 <img src="http://i66.tinypic.com/3462mw8.png" border="0" alt="versione1.6.6"></a>
 A questo punto ritorniamo in “Temi” aggiorniamo nuovamente alla versione 1.6.6-master e attiviamola
