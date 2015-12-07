@@ -30,9 +30,12 @@ Procediamo al corretto inserimento dei dati comparandoli con quelli forniti da G
  
  <a href="http://it.tinypic.com?ref=2888s3c" target="_blank"><img src="http://i66.tinypic.com/2888s3c.png" border="0" alt="impostazioni-master"></a>
 Aggiorniamo  la pagina “statistiche” e il monitoraggio sarà visibile con la nuova grafica ( spero :) )
- <a href="http://it.tinypic.com?ref=29pz1uf" target="_blank"><img src="http://i67.tinypic.com/29pz1uf.png" border="0" alt="Image and video hosting by TinyPic"></a>
+ <a href="http://it.tinypic.com?ref=29pz1uf" target="_blank"><img src="http://i67.tinypic.com/29pz1uf.png" border="0" alt="pagina-statistiche"></a>
 Un volta verificato la corretta visualizzazione della pagina, attiviamo qualora fosse presente, il tema-child precedentemente disattivato!  
+<a href="http://it.tinypic.com?ref=5xjv37" target="_blank"><img src="http://i68.tinypic.com/5xjv37.png" border="0" alt="child-attivato"></a>
 Se al  momento dell’attivazione del child le statistiche restituissero nuovamente errore basterà tornare in impostazioni del tema e salvare nuovamente i dati inseriti nei campi di configurazione.
-
+<a href="http://it.tinypic.com?ref=21ju3pg" target="_blank"><img src="http://i68.tinypic.com/21ju3pg.png" border="0" alt="salvataggio-impostazioni"></a>
 Sarà possibile anche aggiungere una parte testuale, perché,  a differenza di Pasw2013, la pagina statistiche.php è stata resa editabile: 
+<a href="http://it.tinypic.com?ref=2hi4glx" target="_blank"><img src="http://i68.tinypic.com/2hi4glx.png" border="0" alt="pagina-statistiche-testo"></a>
 ottenendo questo risultato:
+<a href="http://it.tinypic.com?ref=4h2qtx" target="_blank"><img src="http://i65.tinypic.com/4h2qtx.png" border="0" alt="statistiche-con-testo"></a>
