@@ -4,16 +4,16 @@ Google Analytics su pasw2015 funziona con OAuth2, in questo mini-tutorial vedrem
 
 
 1.	Colleghiamoci   alla   console   google   per   la   creazione   del   progetto.    Google Developers project  (url [https://console.developers.google.com/project ](https://console.developers.google.com/project )  )
-<a href="http://it.tinypic.com?ref=350o2n4" target="_blank"><img src="http://i63.tinypic.com/350o2n4.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+![](http://i63.tinypic.com/350o2n4.jpg)
  
 2.	Una volta effettuato l’accesso ci si trova in una videata simile a quella sotto riportata.
-<a href="http://it.tinypic.com?ref=bdmcgk" target="_blank"><img src="http://i66.tinypic.com/bdmcgk.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+![](http://i66.tinypic.com/bdmcgk.jpg)
  
 3.	Premere su Use Google APIs (punto 1)
- <p><a href="http://it.tinypic.com?ref=25uqp2w" target="_blank"><img src="http://i66.tinypic.com/25uqp2w.jpg" border="0" alt="Image and video hosting by TinyPic"></a></p>
+ ![](http://i66.tinypic.com/25uqp2w.jpg)
 
 A questo punto la videata sarà la seguente
-<p><a href="http://it.tinypic.com?ref=6qa7ls" target="_blank"><img src="http://i63.tinypic.com/6qa7ls.jpg" border="0" alt="Image and video hosting by TinyPic"></p>
+![](http://i63.tinypic.com/6qa7ls.jpg)
  
 4.	Compilare i campi identificati dai punti 2-3-4 e poi procedere con la creazione punto 5 (lo stamp sotto riportato è un esempio)
 ![](http://i64.tinypic.com/9h5d2t.jpg)
@@ -40,7 +40,7 @@ A questo punto la videata sarà la seguente
  
  
 10.	Selezionare il tipo Service account key (punto 12)
-http://i65.tinypic.com/2vlpnj9.png
+![](http://i65.tinypic.com/2vlpnj9.png)
  
 11.	Premere su select (punto 13) e selezionare New service Account (punto 14)
 
