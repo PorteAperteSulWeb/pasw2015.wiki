@@ -23,7 +23,7 @@ A questo punto la videata sarà la seguente
 
  ![](http://i64.tinypic.com/35commo.jpg)
 
-6.	Ora necessita abilitare le API di analytic, per fare questo scrivere una parte del nome delle api da ricercare come da stamp (punto 7) e premere sulla voce analytic (punto 8)
+6.	Ora necessita abilitare le API di analytics, per fare questo scrivere una parte del nome delle api da ricercare come da stamp (punto 7) e premere sulla voce analytics (punto 8)
 
  ![](http://i67.tinypic.com/2hwdvky.jpg)
 
@@ -69,15 +69,13 @@ Entrare nel proprio profilo di analytics -> area amministrazione (punto 23) -> a
 
  ![](http://i67.tinypic.com/30cc3mr.jpg)
 
-Inserire l’email recuperata nel punto 22 e incollarla nel campo aggiungi autorizzazioni per (punto
-26) – fatto questo impostare leggi e analizza (punto 27) e confermare l’azione con aggiungi (punto
-28) – una volta confermato l’email sarà inserita tra quelle autorizzate (punto 29).
+Inserire l’email recuperata nel punto 22 e incollarla nel campo aggiungi autorizzazioni per (punto 26) – fatto questo impostare leggi e analizza (punto 27) e confermare l’azione con aggiungi (punto 28) – una volta confermato l’email sarà inserita tra quelle autorizzate (punto 29).
  
  ![](http://i63.tinypic.com/2hdqpfd.jpg)
 
 ## Pasw2015
 
-Caricare tramite ftp il file in precedenza rinominato ga-oauthkeyfile.p12 all’interno della cartella del tema Child (punto 31)
+Caricare tramite ftp il file in precedenza rinominato <strong>ga-oauthkeyfile.p12</strong> all’interno della cartella del tema Child (punto 31)
  
 ![](http://i66.tinypic.com/ic7mzb.png)
 
@@ -85,7 +83,7 @@ Altra configurazione da eseguire è all’interno delle tema Pasw2015 -> Menù i
  
 N.B. Al punto 33 viene visualizzato il messaggio <strong>Statistiche con login personale Attive</strong> (punto 33) in quanto viene eseguito un controllo sulla presenza o meno dell’email personalizzata e del file ga-oauthkeyfile.p12, detto ciò potrebbe anche esserci un errore all’interno della pagina statistiche.
 
- 
+ __________________________________
 
 Riporto qui di seguito alcuni errori riscontrati fino ad ora nei vari siti dove mi son collegato. 
 Gli errori dall’1 al 3 sono dovuti dalla funzione copia incolla
