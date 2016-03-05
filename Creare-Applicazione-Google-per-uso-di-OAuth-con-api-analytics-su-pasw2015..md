@@ -92,4 +92,6 @@ Gli errori dall’1 al 3 sono dovuti dalla funzione copia incolla
 3. Username con uno o più spazi vuoti dopo l’emai (non devono esserci spazi vuoti) Gli errori dall’1 al 3 sono dovuti dalla funzione copia incolla
 4. File ga-oauthkeyfile.p12 non associato alla email riportata, questo errore viene riscontrato quando si fanno più test :-P
 5. Email servizio stat non inserita nel profilo analytic
-![](http://i68.tinypic.com/2hwo1o2.jpg)
+__________________________________
+![](http://i67.tinypic.com/2n9ia1x.jpg)
+Quest'opera di Christian Ghellere è distribuita con [Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.](http://creativecommons.org/licenses/by-sa/4.0/)
