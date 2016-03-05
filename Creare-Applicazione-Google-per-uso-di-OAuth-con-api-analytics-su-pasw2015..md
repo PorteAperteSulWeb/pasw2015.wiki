@@ -94,4 +94,4 @@ Gli errori dall’1 al 3 sono dovuti dalla funzione copia incolla
 5. Email servizio stat non inserita nel profilo analytic
 __________________________________
 ![](http://i67.tinypic.com/2n9ia1x.jpg)
-<p>Quest'opera di Christian Ghellere è distribuita con [Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.](http://creativecommons.org/licenses/by-sa/4.0/)</p>
+Quest'opera di Christian Ghellere è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
