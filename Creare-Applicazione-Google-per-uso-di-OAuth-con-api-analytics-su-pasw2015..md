@@ -52,6 +52,7 @@ A questo punto la videata sarà la seguente
  ![](http://i65.tinypic.com/4ugsi8.png)
 
 13.	Una volta creato verrà chiesto di scaricare il file P12 (punto 19), ricordatevi che il file per funzionare su Pasw2015 va rinominato in ga-oauthkeyfile.p12 e caricato nella cartella del tema child
+
 ![](http://i68.tinypic.com/2ntv903.png)
  
 14.	Chiudere la finestra che compare (punto 20)
