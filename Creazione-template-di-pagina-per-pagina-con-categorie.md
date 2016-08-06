@@ -1,0 +1,13 @@
+### Tutorial e creazione di template di pagina con categorie-A cura di Renata Durighello
+1. Salvare in locale il file<strong> page.php</strong> e crearne due copie che verranno nominate:
+
+    <p><strong>a. tmpl_categorypage.php</strong></p>
+
+    <strong>b. page.php</strong>
+
+(è possibile anche creare solo la copia per la pagina di categoria di cui al punto <strong>a.</strong>, ma è sempre bene salvare anche il file originale)
+
+![copia-file](http://i66.tinypic.com/2m81302.jpg)
+
+<p>2.  Aprire i due files in un editor e</p>
+<p>a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong>(cioè prima di <?php get_header(); ?>)<br/>il seguente codice:
