@@ -18,3 +18,4 @@ Template Name: Pagina con categorie <br/>
 */ <br/>
 ?&gt;
 </strong>
+<p>![modifica-categorypage](http://i64.tinypic.com/2zisk6a.jpg)
