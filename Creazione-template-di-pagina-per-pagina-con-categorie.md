@@ -9,5 +9,10 @@
 
 ![copia-file](http://i66.tinypic.com/2m81302.jpg)
 
-<p>2.  Aprire i due files in un editor e</p>
-<p>a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong>(cioè prima di <?php get_header(); ?>)<br/>il seguente codice:
+<p>2.  Aprire i due files in un editor e<br/>
+a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong>(cioè prima di <?php get_header(); ?>)il seguente codice:<br/>
+<?php
+/*
+Template Name: Pagina con categorie
+*/
+?>
