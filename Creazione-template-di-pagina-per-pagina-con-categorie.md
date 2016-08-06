@@ -13,6 +13,7 @@
 a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong>(cioè prima di <?php get_header(); ?>) il seguente codice:<br/>
 <strong>
 &lt;?php<br/>
+
 /*<br/>
 Template Name: Pagina con categorie <br/>
 */ <br/>
@@ -51,3 +52,9 @@ echo '&lt;/div&gt;'; <br/>
 ?&gt; <br/>
 </strong>
 ![modifica-page.php](http://i65.tinypic.com/2s9um43.jpg)
+<p>
+3.	Caricare i due file <strong>tmpl_categorypage.php </strong> e <strong>page.php</strong> all’interno della cartella del proprio tema child: wordpress leggerà il file page.php modificato al posto dell’originale. <br/>
+Se non si possiede un child è possibile caricare i due file nella cartella del tema Pasw2015 (scelta ovviamente sconsigliata), sovrascrivendo il file page.php originale.</p>
+![trasferimento-file](http://i64.tinypic.com/2crk1og.jpg)
+<p>4.	Ricordarsi di scegliere il template di pagina “Pagina con categorie” nel box attributi pagina.<br/>
+![template-page con categorie](http://i64.tinypic.com/10p6kit.jpg)
