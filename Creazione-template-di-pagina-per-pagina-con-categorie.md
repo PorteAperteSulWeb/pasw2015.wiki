@@ -19,4 +19,35 @@ Template Name: Pagina con categorie <br/>
 ?&gt;
 </strong>
 <p>![modifica-categorypage](http://i64.tinypic.com/2zisk6a.jpg)<br/>
-b.	Togliere dal file page.php le righe da 37 a 63, ovvero:<br/>
+b.	Togliere dal file <strong>page.php</strong> le righe da 37 a 63, ovvero:<br/>
+
+<strong>&lt;?php<br/>
+$TitoloPagina=$post-&gt;post_title;<br/>
+if ( get_option('pasw_catpage') != 0 &amp;&amp; get_post_meta($post-&gt;ID, 'usrlo_pagina_categoria', true)!=-1 ) { <br/>
+$categoria_pagina = get_post_meta($post-&gt;ID, 'usrlo_pagina_categoria', true); <br/>
+if(isset($categoria_pagina)){ <br/>
+echo '&lt;div class="clear"&gt;&lt;/div&gt; <br/>
+&lt;div class="pagecat"&gt;'; <br/>
+<br/>
+$category_link = get_category_link( $categoria_pagina ); <br/>
+echo '&lt;a style="float:right;padding: 20px;" href="' . esc_url( $category_link ) . '" title="Tutte le ' .   <br/> get_cat_name( $categoria_pagina) . '"&gt;Visualizza tutto &amp;raquo;&lt;/a&gt;'; <br/>
+</strong><strong>
+echo '&lt;h3&gt;Ultimi 5 articoli pubblicati in "' . strtolower ( get_cat_name( $categoria_pagina)) . "&lt;/h3&gt;'; 
+<br/>
+global $post; <br/> 
+$myposts = get_posts('numberposts=5&amp;category='.$categoria_pagina); <br/>
+foreach($myposts as $post) : <br/>
+setup_postdata($post); <br/>
+global $more; <br/>
+$more = 0; <br/>
+?&gt; <br/>
+&lt;h4&gt;&lt;span class="hdate"&gt;&lt;?php the_time('j M Y') ?&gt;&lt;/span&gt; &lt;a href="&lt;?php  <br/> the_permalink(); ?&gt;"&gt;&lt;?php the_title(); ?&gt;&lt;/a&gt;&lt;/h4&gt; <br/>
+&lt;?php the_excerpt(); <br/>
+endforeach; <br/>
+</strong><strong>
+echo '&lt;/div&gt;'; <br/>
+} <br/>
+} <br/>
+?&gt; <br/>
+</strong>
+![modifica-page.php](http://i65.tinypic.com/2s9um43.jpg)
