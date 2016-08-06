@@ -18,4 +18,5 @@ Template Name: Pagina con categorie <br/>
 */ <br/>
 ?&gt;
 </strong>
-<p>![modifica-categorypage](http://i64.tinypic.com/2zisk6a.jpg)
+<p>![modifica-categorypage](http://i64.tinypic.com/2zisk6a.jpg)<br/>
+b.	Togliere dal file page.php le righe da 37 a 63, ovvero:<br/>
