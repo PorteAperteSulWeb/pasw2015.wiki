@@ -19,7 +19,9 @@ Template Name: Pagina con categorie <br/>
 */ <br/>
 ?&gt;
 </strong>
-<p>![modifica-categorypage](http://i64.tinypic.com/2zisk6a.jpg)<br/>
+<br/>
+<a href="http://it.tinypic.com?ref=2hyb152" target="_blank"><img src="http://i66.tinypic.com/2hyb152.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<br/>
 b.	Togliere dal file <strong>page.php</strong> le righe da 37 a 63, ovvero:<br/>
 
 <strong>&lt;?php<br/>
@@ -51,7 +53,9 @@ echo '&lt;/div&gt;'; <br/>
 } <br/>
 ?&gt; <br/>
 </strong>
-![modifica-page.php](http://i65.tinypic.com/2s9um43.jpg)
+<p>
+<a href="http://it.tinypic.com?ref=v9bud" target="_blank"><img src="http://i66.tinypic.com/v9bud.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+</p>
 <p>
 3.	Caricare i due file <strong>tmpl_categorypage.php </strong> e <strong>page.php</strong> all’interno della cartella del proprio tema child: wordpress leggerà il file page.php modificato al posto dell’originale. <br/>
 Se non si possiede un child è possibile caricare i due file nella cartella del tema Pasw2015 (scelta ovviamente sconsigliata), sovrascrivendo il file page.php originale.</p>
