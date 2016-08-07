@@ -8,14 +8,11 @@
 (è possibile anche creare solo la copia per la pagina di categoria di cui al punto <strong>a.</strong>, ma è sempre bene salvare anche il file originale)
 
 ![copia-file](http://i66.tinypic.com/2m81302.jpg)
-
+![rinomina-file](http://i66.tinypic.com/30bis29.jpg)
 <p>2.  Aprire i due files in un editor e<br/>
-a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong>(cioè prima di <?php get_header(); ?>) il seguente codice:<br/>
+a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong> (cioè prima di &lt;?php get_header(); ?&gt;) il seguente codice:<br/>
 <strong>
 &lt;?php<br/>
-![](http://i67.tinypic.com/2n9ia1x.jpg)
-Quest'opera di Renata Durighello è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
-
 /*<br/>
 Template Name: Pagina con categorie <br/>
 */ <br/>
@@ -24,6 +21,7 @@ Template Name: Pagina con categorie <br/>
 <br/>
 <a href="http://it.tinypic.com?ref=2hyb152" target="_blank"><img src="http://i66.tinypic.com/2hyb152.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 <br/>
+
 b.	Togliere dal file <strong>page.php</strong> le righe da 37 a 63, ovvero:<br/>
 
 <strong>&lt;?php<br/>
@@ -59,6 +57,7 @@ echo '&lt;/div&gt;'; <br/>
 <a href="http://it.tinypic.com?ref=v9bud" target="_blank"><img src="http://i66.tinypic.com/v9bud.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 </p>
 <p>
+
 3.	Caricare i due file <strong>tmpl_categorypage.php </strong> e <strong>page.php</strong> all’interno della cartella del proprio tema child: wordpress leggerà il file page.php modificato al posto dell’originale. <br/>
 Se non si possiede un child è possibile caricare i due file nella cartella del tema Pasw2015 (scelta ovviamente sconsigliata), sovrascrivendo il file page.php originale.</p>
 ![trasferimento-file](http://i64.tinypic.com/2crk1og.jpg)
