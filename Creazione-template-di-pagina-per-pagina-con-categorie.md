@@ -66,7 +66,7 @@ Se non si possiede un child è possibile caricare i due file nella cartella del 
 
 ***
 
-Chi avesse necessità di creare un tema-child da [questo link](https://github.com/Cate55/pasw2015/commit/50822ae2ff11183ed1c13c68406ef3667a2bd408) è possibile scaricare il child con all'interno i file già modificati e il foglio di style senza personalizzazioni.
+Chi avesse necessità di creare un tema-child da [questo link](https://github.com/Cate55/pasw2015/commit/50822ae2ff11183ed1c13c68406ef3667a2bd408) è possibile scaricare il child con all'interno i file già modificati e il foglio di style.css senza personalizzazioni.
 ***
 ![](http://i67.tinypic.com/2n9ia1x.jpg) <br/>
 Quest'opera di Renata Durighello  è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
