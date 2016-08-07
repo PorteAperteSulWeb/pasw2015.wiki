@@ -13,6 +13,8 @@
 a.	Aggiungere in cima al file <strong>tmpl_categorypage.php </strong>(cioè prima di <?php get_header(); ?>) il seguente codice:<br/>
 <strong>
 &lt;?php<br/>
+![](http://i67.tinypic.com/2n9ia1x.jpg)
+Quest'opera di Renata Durighello è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
 
 /*<br/>
 Template Name: Pagina con categorie <br/>
@@ -62,3 +64,8 @@ Se non si possiede un child è possibile caricare i due file nella cartella del 
 ![trasferimento-file](http://i64.tinypic.com/2crk1og.jpg)
 <p>4.	Ricordarsi di scegliere il template di pagina “Pagina con categorie” nel box attributi pagina.<br/>
 ![template-page con categorie](http://i64.tinypic.com/10p6kit.jpg)
+
+
+***
+![](http://i67.tinypic.com/2n9ia1x.jpg)
+Quest'opera di Renata Durighello  è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
