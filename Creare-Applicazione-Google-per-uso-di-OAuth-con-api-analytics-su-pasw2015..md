@@ -58,7 +58,7 @@ A questo punto la videata sarà la seguente
 14.	Chiudere la finestra che compare (punto 20)
 ![](http://i64.tinypic.com/2bo6d0.png)
  
-15.	Una volta conclusa la procedura questa è la situazione che si presenta, premendo sul link Manage service accounts (punto 21) si accede ad una pagina dove è possibile reperire l’email da utilizzare nel proprio profilo google analytic e nelle impostazioni di pasw2015 (punto 22)
+15.	Una volta conclusa la procedura questa è la situazione che si presenta, premendo sul link Manage service accounts (punto 21) si accede ad una pagina dove è possibile reperire l’email da utilizzare nel proprio profilo google analytics e nelle impostazioni di pasw2015 (punto 22)
  
  ![](http://i64.tinypic.com/il9fs1.png  )
  
