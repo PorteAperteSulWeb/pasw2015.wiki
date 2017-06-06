@@ -15,9 +15,8 @@ Verifichiamo se le modifiche effettuate abbiamo avuto esito positivo!
 Può succedere però che ancora la pagina statistiche restituisca una serie di errori o appaia una “pagina trasparente”!
 <img src="http://i63.tinypic.com/2a6ttp0.png" border="0" alt="pagina-trasparente"></a>
 ## Procediamo in questo modo:	
-accediamo alla dashboard di Google Analytics e verifichiamo (gestione utenti)se è stato aggiunto l’account  assegnato in modalità di lettura 
-Indirizzo email: 576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com
-<img src="http://i63.tinypic.com/maawt2.png" border="0" alt="account-ga"></a>
+accediamo alla dashboard di Google Analytics e verifichiamo (gestione utenti)se è stato aggiunto la  assegnata in modalità di lettura 
+![mail](http://funkyimg.com/i/2tWP3.png)
 Accediamo nuovamente alla bacheca del nostro sito, <strong>disattiviamo il child</strong>, scarichiamo la versione pasw2015-1.6.6 e attiviamola 
 <p><img src="http://i64.tinypic.com/29yqet0.jpg" border="0" alt="aspetto-temi"></p>
 <p><img src="http://i66.tinypic.com/wa4pd0.png" border="0" alt="versione-tema"></p>
