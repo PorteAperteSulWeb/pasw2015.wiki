@@ -67,4 +67,4 @@ Verificare:
 Vedi tutorial "[Come intervenire se la pagina statistiche restituisce errore!](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Proviamo-a...!-Come-intervenire-se-la-pagina-statistiche-restituisce-errore!)"
 __________________________________
 ![](http://i67.tinypic.com/2n9ia1x.jpg)
-Quest'opera di Catrina Toccafondi  è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
+Quest'opera di Caterina Toccafondi  è distribuita con <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale.</a>
