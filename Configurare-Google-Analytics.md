@@ -19,7 +19,7 @@ Attenzione è necessario l'utilizzo di una tema child ([vedi tutorial](https://g
 *Ricordarsi di inserire  l’email (prelevata da Manage service accounts) nel proprio profilo google analytics e nelle impostazioni di pasw2015. 
   ![](http://i64.tinypic.com/il9fs1.png  ) 
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/ePkPY"><a href="//imgur.com/ePkPY"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
 ![Impostazioni PASW2015](http://i58.tinypic.com/dwcnlg.jpg)
