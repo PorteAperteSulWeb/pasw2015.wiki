@@ -18,7 +18,7 @@ Attenzione è necessario l'utilizzo di una tema child ([vedi tutorial](https://g
 ![](http://i67.tinypic.com/2z4n3gy.png)
 *Ricordarsi di inserire  l’email (prelevata da Manage service accounts) nel proprio profilo google analytics e nelle impostazioni di pasw2015. 
   ![](http://i64.tinypic.com/il9fs1.png  ) 
-
+## accedi al profilo Google Analytics ed inserisci la mail in gestioni utenti, in modalità di lettura 
 ![mail](http://funkyimg.com/i/2tWP3.png)
 
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
