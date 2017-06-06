@@ -9,12 +9,9 @@ Ricordarsi  di creare un account google (consiglio di utilizzare uno esclusivo p
 *vedi immagine
 ![registrazione](http://i57.tinypic.com/152fadc.jpg)
 
-Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre,<strong>importante</strong>, aggiungere un nuovo indirizzo oltre quello già presente, in modalità di lettura
-Copiare  l'indirizzo trascritto (senza apici) ed incollalo in "gestione utenti" come da immagine
-
-'576457711209-4buphlu09fg6rakbpraf5qpe7hov7uri@developer.gserviceaccount.com' 
-
-![indirizzo](http://i62.tinypic.com/110dw94.jpg)
+Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre,<strong>importante</strong>, accedere alla console alla console google per la creazione del progetto. Google Developers project (url [Google API Console - Console developers google](https://accounts.google.com/ServiceLogin/signinchooser?service=cloudconsole&osid=1&passive=true&continue=https%3A%2F%2Fconsole.developers.google.com%2Fproject&flowName=GlifWebSignIn&flowEntry=ServiceLogin) 
+Progedere alla creazione del progetto seguendo passo passo il [tutorial](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Creare-Applicazione-Google-per-uso-di-OAuth-con-api-analytics-su-pasw2015.) di Christian Ghellere
+Attenzione è necessario l'utilizzo di una tema child ([vedi tutorial](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Creare-un-Tema-Child))
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
 ![Impostazioni PASW2015](http://i58.tinypic.com/dwcnlg.jpg)
 
@@ -58,4 +55,4 @@ Verificare:
 -nel menù di sinistra cliccare <strong>APIs & auth</strong> e successivamente su <strong>APIs</strong>
 ![console API](http://i62.tinypic.com/bfnuwi.jpg)
 ![abilitare le API](http://i58.tinypic.com/9bkqwk.jpg)
-
+Vedi tutorial "[Come intervenire se la pagina statistiche restituisce errore!](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Proviamo-a...!-Come-intervenire-se-la-pagina-statistiche-restituisce-errore!)"
