@@ -10,15 +10,14 @@ Ricordarsi  di creare un account google (consiglio di utilizzare uno esclusivo p
 ![registrazione](http://i57.tinypic.com/152fadc.jpg)
 
 Una volta inseriti tutti i dati per ottenere l'ID monitoraggio occorre, <strong>importante</strong>, accedere alla console Google, con le vostre credenziali, per la creazione del progetto: 
-Google Developers project (url [Google API Console - Console developers google](https://accounts.google.com/ServiceLogin/signinchooser?service=cloudconsole&osid=1&passive=true&continue=https%3A%2F%2Fconsole.developers.google.com%2Fproject&flowName=GlifWebSignIn&flowEntry=ServiceLogin) 
+Google Developers project (url [Google API Console - Console developers google](https://accounts.google.com/ServiceLogin/signinchooser?service=cloudconsole&osid=1&passive=true&continue=https%3A%2F%2Fconsole.developers.google.com%2Fproject&flowName=GlifWebSignIn&flowEntry=ServiceLogin) )
 ![](http://i63.tinypic.com/350o2n4.jpg)
 Procedere alla creazione del progetto seguendo passo passo il [tutorial](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Creare-Applicazione-Google-per-uso-di-OAuth-con-api-analytics-su-pasw2015.) di Christian Ghellere.
 
 Attenzione è necessario l'utilizzo di una tema child ([vedi tutorial](https://github.com/PorteAperteSulWeb/pasw2015/wiki/Creare-un-Tema-Child) ), nel quale andrete a trasferire il file rinominato in <strong>ga-oauthkeyfile.p12</strong>, generato dalla creazione del progetto.
 ![](http://i67.tinypic.com/2z4n3gy.png)
 *Ricordarsi di inserire  l’email (prelevata da Manage service accounts) nel proprio profilo google analytics e nelle impostazioni di pasw2015. 
- ![](http://i68.tinypic.com/29yi6ue.png)
- ![](http://i64.tinypic.com/il9fs1.png  ) 
+  ![](http://i64.tinypic.com/il9fs1.png  ) 
 
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
 ![Impostazioni PASW2015](http://i58.tinypic.com/dwcnlg.jpg)
