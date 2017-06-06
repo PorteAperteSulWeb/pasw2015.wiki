@@ -32,11 +32,6 @@ ID Monitoraggio
 Inserire in ID-profilo l’ID-Vista
 ![](http://i62.tinypic.com/11kdu0y.jpg)
 
-Proseguire con gli altri dati compresa password
-![](http://i58.tinypic.com/idrax0.jpg)
-
-Appena la personalizzazione sarà salvata la password verrà criptata ed in caso di errore non sarà più visibile come nel tema precedente, complimenti a Marco Milesi e agli autori del tema, grande innovazione.
-![](http://i62.tinypic.com/29dv68g.jpg)
 
 A questo punto occorre creare una nuova pagina, nominarla “Statistiche di accessi” o come ritenete più opportuno, e associarla al rispettivo modello “statistiche”
 Nel box della pagina è possibile anche inserire un testo introduttivo, il file statistiche.php è editabile
