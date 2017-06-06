@@ -22,7 +22,7 @@ Attenzione è necessario l'utilizzo di una tema child ([vedi tutorial](https://g
 ![mail](http://funkyimg.com/i/2tWP3.png)
 
 Eseguito questa configurazione, loggarsi come amministratore ed andare in impostazioni di Pasw2015
-![http://funkyimg.com/i/2tXnd.png](Impostazioni-GA)
+![Impostazioni-GA](http://funkyimg.com/i/2tXnd.png)
 
 Inserire i codici richiesti
 ID Monitoraggio
