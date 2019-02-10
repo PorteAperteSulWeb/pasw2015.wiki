@@ -69,35 +69,36 @@ Apriamo in locale il file function.php già presente nel tema child ed inseriamo
 
 /* Add customizer settings
 -------------------------------------------------------- */
-
 function pasw2015_customize_register($wp_customize){
 
-$wp_customize-&gt;add_section('pasw2015_banner', array(
-'title' =&gt; __('Banner', 'pasw2015'),
-'description' =&gt; __('All the info about the banner', 'pasw2015'),
-'priority' =&gt; 20
-)
-);
+  $wp_customize->add_section('pasw2015_banner', array(
+      'title' => __('Banner', 'pasw2015'),
+      'description' => __('All the info about the banner', 'pasw2015'),
+      'priority' => 20
+    )
+  );
 
-/* Banner Image */
-$wp_customize -&gt;add_setting('pasw2015_banner_image', array( 'default' =&gt; ''));
-$wp_customize -&gt;add_control( new WP_Customize_Image_Control( $wp_customize, 'pasw2015_banner_image', array(
-'section' =&gt; 'pasw2015_banner',
-'label' =&gt; __('Banner Image', 'pasw2015'),
-'settings' =&gt; 'pasw2015_banner_image'
-)));
+  /* Logo Image */
+  $wp_customize ->add_setting('pasw2015_banner_image', array( 'default' => ''));
+  $wp_customize ->add_control( new WP_Customize_Image_Control( $wp_customize, 'pasw2015_banner_image', array(
+    'section' => 'pasw2015_banner',
+    'label' => __('Banner Image', 'pasw2015'),
+    'settings' => 'pasw2015_banner_image'
+  )));
 
-/* Banner alt text */
-$wp_customize -&gt;add_setting('pasw2015_banner_alt_text', array( 'default' =&gt; 'Banner right'));
-$wp_customize -&gt;add_control('pasw2015_banner_alt_text', array(
-'section' =&gt; 'pasw2015_banner',
-'label' =&gt; __('Banner alt text', 'pasw2015'),
-'type' =&gt; 'text'
-));
+  /* Logo alt text */
+  $wp_customize ->add_setting('pasw2015_banner_alt_text', array( 'default' => 'Banner right'));
+  $wp_customize ->add_control('pasw2015_banner_alt_text', array(
+    'section' => 'pasw2015_banner',
+    'label' => __('Banner alt text', 'pasw2015'),
+    'type' => 'text'
+  ));
+
 
 }
 
 add_action('customize_register', 'pasw2015_customize_register');
+
 
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-function.png"><img class="alignnone wp-image-2966 size-full" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-function.png" alt="img-function" width="85%" /></a>
 
