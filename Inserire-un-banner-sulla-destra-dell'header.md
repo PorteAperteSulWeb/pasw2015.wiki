@@ -142,6 +142,7 @@ Salviamo il file e trasferiamolo via ftp nel tema-child.
 Ecco che nel customizer avrai il nuovo modulo con possibilità di cambiare immagine secondo le tue esigenze.
 
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/banner-customize.png"><img class="alignnone size-medium wp-image-2969" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/banner-customize-273x300.png" alt="banner-customize" width="273" height="300" /></a>
+
 La funzione 'if',  inserita nel file header.php, indica a WordPress che se (if) il campo è diverso da vuoto "vai a mostrare l'immagine customizzata, altrimenti (else) vai a visualizzare l'immagine impostata" (nel nostro caso logo-repubblica)
 
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/cambia-img.png"><img class="alignnone wp-image-2970 size-full" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/cambia-img.png" alt="cambia-img" width="85%" /></a>
