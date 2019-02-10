@@ -55,9 +55,11 @@ avendo creato una nuova classe la regola sarà:
 se volessimo aumentare o centrare verticalmente possiamo aggiungere un margin-top (dipende anche dal height dell'header):
 
 #headerbanner {
+
 	float:right;
 	margin-left:5px;
         margin-top: 6px;
+
 }
 
 
