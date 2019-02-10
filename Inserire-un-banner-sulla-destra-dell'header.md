@@ -11,23 +11,23 @@ Per prima cosa scarichiamo in locale il file header.php e inseriamo lo snippet n
 
 Trascrivo di seguito lo snippet aggiunto, troverente comunque a fondo articolo il link per il download dei file modificati
 
-&lt;div id="header-interno"&gt;
+<div id="header-interno">
 
-&lt;a href="&lt;?php bloginfo('url'); ?&gt;"&gt;&lt;img style="max-height:160px;" src="&lt;?php echo get_option('pasw_logo'); ?&gt;" alt="" class="logo"/&gt;&lt;/a&gt;
-<strong>/*(da qui il codice aggiunto, ho trascritto il div già esistente per individuare con più esattezza dove inserire la modifica)*/</strong>
-&lt;div id="headerbanner"&gt;
-&lt;?php if(get_theme_mod('pasw2015_banner_image', '')!= ''){?&gt;
+        <a href="<?php bloginfo('url'); ?>"><img style="max-height:100px;" src="<?php echo get_option('pasw_logo'); ?>" alt="" class="logo"/></a>
+        
+		<div id="headerbanner">
+			 <?php if(get_theme_mod('pasw2015_banner_image', '')!= ''){?>
 
-&lt;a href="&lt;?php bloginfo('url'); ?&gt;"&gt;&lt;img style="max-height:100px;" src="&lt;?php echo get_theme_mod('pasw2015_banner_image', ''); ?&gt;" alt="&lt;?php echo get_theme_mod('pasw2015_banner_alt_text', ''); ?&gt;"&gt;
+        <a href="<?php bloginfo('url'); ?>"><img style="max-height:100px;" src="<?php echo get_theme_mod('pasw2015_banner_image', ''); ?>" alt="<?php echo get_theme_mod('pasw2015_banner_alt_text', ''); ?>">
 
-&lt;?php } else {?&gt;
+      <?php  } else {?>
 
-&lt;a href="&lt;?php bloginfo('url'); ?&gt;"&gt;&lt;img style="max-height:110px;" src="&lt;?php echo get_template_directory_uri(); ?&gt;/images/repubblica-italiana.png" alt="banner sito"&gt;
+        <a href="<?php bloginfo('url'); ?>"><img style="max-height:110px;" src="<?php echo get_template_directory_uri(); ?>/images/repubblica-italiana.png" alt="banner sito">
 
-&lt;?php } ?&gt;
-&lt;/a&gt;
+      <?php } ?>
+      </a>
 
-&lt;/div&gt;
+	</div>
 
 *****************************************************************
 
