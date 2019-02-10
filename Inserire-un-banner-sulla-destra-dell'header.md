@@ -36,6 +36,7 @@ Trascrivo di seguito lo snippet aggiunto, troverente comunque a fondo articolo i
 Andiamo ad uploadare il nostro file modificato nel tema-child (per chi non avesse un child può sovrascrivere i file del tema, ma avendo cura di fare  un backup preventivo e tenendo presente che le modifiche andranno perse con un eventuale aggiornamento)
 
 A questo punto avremo una situazione più o meno così, il logo-repubblica  al centro e titolo del sito che sfasa
+
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/header-senza-css.png"><img class="alignnone wp-image-2960 size-full" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/header-senza-css.png" alt="header-senza-css" width="85%" /></a>
 
 Andiamo a sistemare il css:
@@ -58,6 +59,7 @@ margin-top: 6px;
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-css-aggiuntivo.png"><img class="alignnone size-medium wp-image-2967" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-css-aggiuntivo-300x285.png" alt="img-css-aggiuntivo" width="300" height="285" /></a>
 
 questo il risultato
+
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/header-banner-ok.png"><img class="alignnone wp-image-2963 size-full" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/header-banner-ok.png" alt="header-banner-ok" width="85%" /></a>
 <h3>Procediamo a customizzare</h3>
 Per avere una panoramica su tutte le funzionalità del customizer di WordPress basta accedere a questo <a href="https://codex.wordpress.org/Theme_Customization_API">link</a>
