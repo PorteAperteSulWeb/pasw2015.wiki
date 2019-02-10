@@ -43,17 +43,21 @@ Andiamo a sistemare il css:
 <strong>bacheca&gt;aspetto&gt;personalizza&gt;css aggiuntivo</strong>
 
 avendo creato una nuova classe la regola sarà:
+
 #headerbanner {
 	float:right;
 	margin-left:5px;
 }
+
 se volessimo aumentare o centrare verticalmente possiamo aggiungere un margin-top (dipende anche dal height dell'header):
 
-#headerbanner{
-float: right;
-margin-left: 5px;
-margin-top: 6px;
+#headerbanner {
+	float:right;
+	margin-left:5px;
+        margin-top: 6px;
 }
+
+
 
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-css-aggiuntivo.png"><img class="alignnone size-medium wp-image-2967" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-css-aggiuntivo-300x285.png" alt="img-css-aggiuntivo" width="300" height="285" /></a>
 
@@ -69,6 +73,7 @@ Apriamo in locale il file function.php già presente nel tema child ed inseriamo
 
 /* Add customizer settings
 -------------------------------------------------------- */
+
 function pasw2015_customize_register($wp_customize){
 
   $wp_customize->add_section('pasw2015_banner', array(
@@ -78,7 +83,8 @@ function pasw2015_customize_register($wp_customize){
     )
   );
 
-  /* Logo Image */
+  /* Banner Image */
+
   $wp_customize ->add_setting('pasw2015_banner_image', array( 'default' => ''));
   $wp_customize ->add_control( new WP_Customize_Image_Control( $wp_customize, 'pasw2015_banner_image', array(
     'section' => 'pasw2015_banner',
@@ -86,7 +92,8 @@ function pasw2015_customize_register($wp_customize){
     'settings' => 'pasw2015_banner_image'
   )));
 
-  /* Logo alt text */
+  /* Banner alt text */
+
   $wp_customize ->add_setting('pasw2015_banner_alt_text', array( 'default' => 'Banner right'));
   $wp_customize ->add_control('pasw2015_banner_alt_text', array(
     'section' => 'pasw2015_banner',
@@ -98,6 +105,7 @@ function pasw2015_customize_register($wp_customize){
 }
 
 add_action('customize_register', 'pasw2015_customize_register');
+
 
 
 <a href="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-function.png"><img class="alignnone wp-image-2966 size-full" src="http://www.scuolacooperativa.net/wp3-social/wp-content/uploads/2019/02/img-function.png" alt="img-function" width="85%" /></a>
