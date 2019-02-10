@@ -56,9 +56,9 @@ se volessimo aumentare o centrare verticalmente possiamo aggiungere un margin-to
 
 #headerbanner {
 
-	float:right;
-	margin-left:5px;
-        margin-top: 6px;
+float:right;
+margin-left:5px;
+margin-top: 6px;
 
 }
 
@@ -81,35 +81,58 @@ Apriamo in locale il file function.php già presente nel tema child ed inseriamo
 
 function pasw2015_customize_register($wp_customize){
 
+
   $wp_customize->add_section('pasw2015_banner', array(
+
       'title' => __('Banner', 'pasw2015'),
+
       'description' => __('All the info about the banner', 'pasw2015'),
+
       'priority' => 20
+
     )
+
   );
+
 
   /* Banner Image */
 
+
   $wp_customize ->add_setting('pasw2015_banner_image', array( 'default' => ''));
+
   $wp_customize ->add_control( new WP_Customize_Image_Control( $wp_customize, 'pasw2015_banner_image', array(
+
     'section' => 'pasw2015_banner',
+
     'label' => __('Banner Image', 'pasw2015'),
+
     'settings' => 'pasw2015_banner_image'
+
   )));
+
 
   /* Banner alt text */
 
+
   $wp_customize ->add_setting('pasw2015_banner_alt_text', array( 'default' => 'Banner right'));
+
   $wp_customize ->add_control('pasw2015_banner_alt_text', array(
+
     'section' => 'pasw2015_banner',
+
     'label' => __('Banner alt text', 'pasw2015'),
+
     'type' => 'text'
+
   ));
+
 
 
 }
 
+
 add_action('customize_register', 'pasw2015_customize_register');
+
 
 
 
