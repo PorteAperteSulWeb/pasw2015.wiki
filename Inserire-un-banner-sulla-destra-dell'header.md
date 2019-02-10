@@ -43,11 +43,10 @@ Andiamo a sistemare il css:
 <strong>bacheca&gt;aspetto&gt;personalizza&gt;css aggiuntivo</strong>
 
 avendo creato una nuova classe la regola sarà:
-#headerbanner{
-float: right;
-margin-left: 5px;
+#headerbanner {
+	float:right;
+	margin-left:5px;
 }
-
 se volessimo aumentare o centrare verticalmente possiamo aggiungere un margin-top (dipende anche dal height dell'header):
 
 #headerbanner{
