@@ -161,3 +161,4 @@ Questa la <a href="http://catewp3.altervista.org/home-2/">demo</a> , da <a href=
  	<li><span class="text_exposed_show">gli snippet condivisi sono stati salvati in .php e .css apriteli con un buon editor di testo (NotePad++) </span></li>
 </ul>
 Per qualsiasi chiarimento<a href="mailto:catetoccafondi@gmail.com"> contattami</a> senza problemi
+**Indicazioni su codici, suggerimenti, tutorial per la relizzazioni di codici a cura di <a href="http://it.tinypic.com?ref=elelcg" target="_blank"><img src="http://i64.tinypic.com/elelcg.png" border="0" alt="Image and video hosting by TinyPic"></a>[MARCHETTI DESIGN-Andrea Marchetti](https://www.marchettidesign.net/chi-sono/)
