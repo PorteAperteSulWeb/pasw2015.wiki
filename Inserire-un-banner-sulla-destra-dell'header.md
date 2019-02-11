@@ -163,4 +163,5 @@ Questa la <a href="http://catewp3.altervista.org/home-2/">demo</a> , da <a href=
 Per qualsiasi chiarimento<a href="mailto:catetoccafondi@gmail.com"> contattami</a> senza problemi!
 
 **Indicazioni su codici, suggerimenti, tutorial per la relizzazioni di codici sono a cura di 
+
 <img src="http://i64.tinypic.com/elelcg.png" border="0" alt="Image and video hosting by TinyPic"></a>[MARCHETTI DESIGN-Andrea Marchetti](https://www.marchettidesign.net/chi-sono/)
