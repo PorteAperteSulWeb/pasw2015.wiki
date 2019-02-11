@@ -161,6 +161,7 @@ Questa la <a href="http://catewp3.altervista.org/home-2/">demo</a> , da <a href=
  	<li><span class="text_exposed_show">gli snippet condivisi sono stati salvati in .php e .css apriteli con un buon editor di testo (NotePad++) </span></li>
 </ul>
 Per qualsiasi chiarimento<a href="mailto:catetoccafondi@gmail.com"> contattami</a> senza problemi!
+--------------------------------------------------------------------------
 
 **Indicazioni, suggerimenti, tutorial per la relizzazioni di codici sono a cura di 
 
