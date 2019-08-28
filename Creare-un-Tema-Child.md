@@ -34,11 +34,8 @@ La prima cosa da fare nella cartella del nuovo tema è la creazione del file sty
 potrebbe tranquillamente fare una copia dello stesso file del tema genitore, oppure
 potrebbe essere più comodo partire da un file vuoto e riportare solo la modifica.
 
-##Struttura di base del file style.css nel tema child
-Il file style.css è fondamentale, oltre a definire i CSS del nuovo tema, fornisce a
-WordPress tutte le informazioni necessarie per fargli capire che il tema che stiamo
-realizzando è figlio legittimo di cotanto padre. Tutto avviene nella prime righe
-commentate del file:  
+## Struttura di base del file style.css nel tema child
+Il file style.css è fondamentale, oltre a definire i CSS del nuovo tema, fornisce a WordPress tutte le informazioni necessarie per fargli capire che il tema che stiamo realizzando è figlio legittimo di cotanto padre. Tutto avviene nella prime righe commentate del file:  
 
 
     /*
