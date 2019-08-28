@@ -1,7 +1,7 @@
 Riportiamo l'ottimo lavoro che Caterina Toccafondi ha pubblicato nel gruppo Facebook "Siti scolastici" per la creazione del tema child.
 Un grazie quindi per il prezioso contributo che per maggior fruibilità viene ripreso in questo spazio.
 
-##Introduzione
+## Introduzione
 
 I temi child permettono di personalizzare un tema senza dover modificare il tema
 originale.
