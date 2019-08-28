@@ -82,7 +82,7 @@ Ecco come si presenterà in remoto la nostra cartella con il tema-child
 ...e con lo screenshot nei temi 
 
 ![](http://i61.tinypic.com/x1g5ly.png)
-##Modificare un thema child per WordPress!
+## Modificare un thema child per WordPress!
 Così com’è, il nuovo tema è una copia precisa del tema genitore. Se così non fosse abbiamo sbagliato qualcosa nelle poche istruzioni precedenti, oppure il tema originale richiede istruzioni particolari per la realizzazione di un tema child. 
 Ora occorre iniziare con la personalizzazione che, ricordiamocelo, va fatta tutta nella cartella del tema Child e non nel tema genitore, altrimenti vanifichiamo tutto il lavoro fin qui eseguito.
 La regola di base è: il nuovo tema child carica prima tutti i CSS ed i template che sono nella sua cartella. Se lo stesso file è presente sia nella cartella del tema child che in quella del tema originale, il primo viene utilizzato al posto del secondo.
