@@ -17,17 +17,17 @@ continuerà a leggere le altre pagine (come ad esempio 404.php o header.php ecc)
 tema orginario.  
 Se invece volessimo apportare modifiche ad altri file dobbiamo copiare nella cartella i
 file che ci interessano.
-##Perché utile creare un tema child?
+## Perché utile creare un tema child?
 In caso di aggiornamento del tema originario, non perderemo le modifiche fatte sul
 file style.css del tema child. È consigliabile ricreare il tema child con i nuovi file
 copiandoli dal tema originale aggiornato e riapplicando quindi le modifiche.
 Lavorando su un tema child inoltre, in caso di errore nei file è sufficiente riattivare il
 tema originario per ripristinare l’operatività del sito, non compromettendone quindi
 l’efficienza.
-##La cartella per il nuovo tema child.
+## La cartella per il nuovo tema child.
 Personalmente preferisco creare la cartella in locale e poi trasferirla via ftp dove solitamente ci sono i temi di WordPress, ossia wp-content/themes, per comodità dare un nome alla cartella che riporti al nome del tema che vogliamo utilizzare come tema genitore più il suffisso -child, quindi nel nostro caso pasw2015-child senza aggiungere altro (in caso di versioni rinominare la cartella)
 
-##Il primo file del nuovo tema child.
+## Il primo file del nuovo tema child.
 La prima cosa da fare nella cartella del nuovo tema è la creazione del file style.css. Si
 potrebbe tranquillamente fare una copia dello stesso file del tema genitore, oppure
 potrebbe essere più comodo partire da un file vuoto e riportare solo la modifica.
