@@ -17,6 +17,7 @@ continuerà a leggere le altre pagine (come ad esempio 404.php o header.php ecc)
 tema orginario.  
 Se invece volessimo apportare modifiche ad altri file dobbiamo copiare nella cartella i
 file che ci interessano.
+
 ## Perché utile creare un tema child?
 In caso di aggiornamento del tema originario, non perderemo le modifiche fatte sul
 file style.css del tema child. È consigliabile ricreare il tema child con i nuovi file
@@ -24,6 +25,7 @@ copiandoli dal tema originale aggiornato e riapplicando quindi le modifiche.
 Lavorando su un tema child inoltre, in caso di errore nei file è sufficiente riattivare il
 tema originario per ripristinare l’operatività del sito, non compromettendone quindi
 l’efficienza.
+
 ## La cartella per il nuovo tema child.
 Personalmente preferisco creare la cartella in locale e poi trasferirla via ftp dove solitamente ci sono i temi di WordPress, ossia wp-content/themes, per comodità dare un nome alla cartella che riporti al nome del tema che vogliamo utilizzare come tema genitore più il suffisso -child, quindi nel nostro caso pasw2015-child senza aggiungere altro (in caso di versioni rinominare la cartella)
 
@@ -65,18 +67,16 @@ Riporto immagine del file .css e del file funtions.php (fare attenzione al salva
 <a href="http://it.tinypic.com?ref=1rdzpx" target="_blank"><img src="http://i57.tinypic.com/1rdzpx.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 <a href="http://it.tinypic.com?ref=2vl8cbc" target="_blank"><img src="http://i60.tinypic.com/2vl8cbc.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 **Ricapitolando**:
-La prima parte commentata ( /*...... */ ) fornisce a WordPress le informazioni riguardanti il nuovo tema, come la descrizione, l’autore e altre cose.
+La prima parte commentata ( /*...... */ ) fornisce all'utilizzatore le informazioni riguardanti il nuovo tema, come la descrizione, l’autore e altre cose.
 La riga importante della prima parte è quella che inizia con Template, con la quale si va ad indicare il tema che vogliamo utilizzare come genitore. Deve corrispondere al nome della cartella del tema in questione ed è importante rispettare maiuscole/minuscole del nome della cartella (generalmente tutta in minuscolo).
 ![](http://i57.tinypic.com/2znnwud.png)
 
 Questo percorso è valido per qualsiasi installazione di WordPress, ovviamente riferita al tema, indicato, originale. In caso di altri temi, basta solo sostituire, in questo caso Pasw2015, con il nome della cartella del tema.
-##Attivare il nuovo tema
+## Attivare il nuovo tema
 A questo punto possiamo attivare il nuovo tema child, se non abbiamo sbagliato niente nell’intestazione del file style.css e nel codice del file functions.php, ce lo troveremo tra i temi disponibili, con il nome e la descrizione che abbiamo indicato. Non ci sarà nessuna immagine di anteprima, ma è normale e non è un problema funzionale.
 <a href="http://it.tinypic.com?ref=flgcns" target="_blank"><img src="http://i60.tinypic.com/flgcns.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
-Se proprio volessimo, per averla occorre mettere un file immagine chiamato
-screenshot.png (una immagine di dimensioni 300 x 250 pixel) nella cartella del tema
-child. È possibile copiare quella del tema originale, o farne una personalizzata.
+Se proprio volessimo, per averla occorre mettere un file immagine chiamato screenshot.png (una immagine di dimensioni 300 x 250 pixel) nella cartella del tema child. È possibile copiare quella del tema originale, o farne una personalizzata.
 
 Ecco come si presenterà in remoto la nostra cartella con il tema-child
 
@@ -102,18 +102,18 @@ Quindi, come detto prima, se nel nostro tema child ci mettiamo dei file presi da
 Invece per tutti i file mancanti nel tema child, vengono utilizzati i file del tema originale.
 Se vogliamo appunto modificare il piè di pagina del sito, prendiamo il file footer.php del tema originale, lo copiamo  nel tema child, e qui lo modifichiamo. Qualcosa va storto? Nessun problema, cancelliamo il file dal tema child e immediatamente caricato quello del tema originale.
 
-##Proviamo adesso a fare una modifica …
+## Proviamo adesso a fare una modifica …
 Per modificare il nostro tema dobbiamo capire dove intervenire e qui ci viene in aiuto, il componente Firebug, se utilizziamo Firefox (altrimenti in GoogleChrome “Strumenti per sviluppatori”)
 <a href="http://it.tinypic.com?ref=2zz553k" target="_blank"><img src="http://i57.tinypic.com/2zz553k.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 Adesso spostiamoci nell’editor del tema child> foglio di style.css modificato:
 <a href="http://it.tinypic.com?ref=5xslsw" target="_blank"><img src="http://i57.tinypic.com/5xslsw.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-##Modifica in un altro file: footer.php
+## Modifica in un altro file: footer.php
 Le modifiche riportate servono per personalizzare il logo nel footer, in modo tale che non sia lo stesso dell’header  e la non ripetizione dell’intestazione dell’istituto.
 <a href="http://it.tinypic.com?ref=2u4lbbq" target="_blank"><img src="http://i59.tinypic.com/2u4lbbq.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-##....Questo il risultato ottenuto 
+## ....Questo il risultato ottenuto 
 <a href="http://it.tinypic.com?ref=4rt1ew" target="_blank"><img src="http://i61.tinypic.com/4rt1ew.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-##Utilizzare functions.php
+## Utilizzare functions.php
 A differenza di style.css, il functions.php di un tema child non sovrascrive il file corrispondente nel tema genitore. Viene invece caricato in aggiunta al functions.php del genitore. (Più in dettaglio, viene caricato subito prima del file del genitore.) 
 In questo modo il functions.php del tema child fornisce un metodo semplice e poco problematico per modificare le funzionalità del tema genitore. Si immagini di voler aggiungere una funzione PHP al proprio tema. Il metodo più rapido è di aprire il file functions.php ed inserirvi la funzione, ma in questo modo la prossima volta che il tema verrà aggiornato la funzione sparirà. Esiste un'alternativa: aggiungere nel tema-child creato  un file functions.php e inserire una funzione a questo file. La funzione svolgerà esattamente lo stesso lavoro, con il vantaggio di non venir influenzata da futuri aggiornamenti del tema genitore. Non va copiato l'intero contenuto del functions.php del tema genitore all'interno del functions.php del tema child, ma solo la funzione desiderata.
 La struttura di functions.php è: 
@@ -121,4 +121,3 @@ un tag di apertura PHP in cima, un tag di chiusura PHP alla fine ed in mezzo i p
 <?php
 .....
 ?>
-
