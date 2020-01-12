@@ -1,14 +1,14 @@
 Guida a cura di Guido Spanti
 
-##1. INTRODUZIONE
+## 1. INTRODUZIONE
 
-###1.1 HOMEPAGE FLESSIBILE
+### 1.1 HOMEPAGE FLESSIBILE
 
 Una delle grandi novità introdotte in pasw 2015 è, certamente, il nuovo modello di template di pagina “Home page”. Ridisegnato completamente nella sua struttura, ci consente, a differenza di Pasw 2013, di avere una maggiore flessibilità nella presentazione dei contenuti della nostra Homepage.
 
 Comprendere bene il funzionamento, quindi, è importante per riuscire a sfruttare a nostro vantaggio e secondo le nostre esigenze tutte le potenzialità offerte.
 
-###1.2 LA DIFFERENZA CON PASW 2013
+### 1.2 LA DIFFERENZA CON PASW 2013
 
 Tutti gli utenti di Pasw 2013, conoscono bene la struttura principale del contenitore in homepage, suddiviso cioè in due colonne fisse, all’interno delle quali, tramite il settaggio nelle impostazioni del tema, sono inseriti automaticamente i contenuti provenienti dagli articoli e pagine.
 
@@ -16,9 +16,9 @@ Se da un lato questa impostazione nativa del template di pagina semplifica notev
 
 Nel nuovo template “Home page” di Pasw 2015 tutto questo non è più necessario. Grazie alla sua struttura, sviluppata per “Aree Widget”, è possibile, con pochi e semplici passaggi, diversificare notevolmente il layout di pagina, senza necessariamente scrivere righe di codice.
 
-##2. LA STRUTTURA
+## 2. LA STRUTTURA
 
-###2.1 LE TRE FASCE ORIZZONTALI
+### 2.1 LE TRE FASCE ORIZZONTALI
 
 Il nuovo modello “Home page” è stato disegnato per suddividere il contenitore in tre fasce orizzontali:
 * Prima Fascia (testo homepage)
@@ -29,7 +29,7 @@ Nella figura 1, possiamo vedere un semplice schema di questa struttura. Osservia
 
 ![immagine1-schema del contenitore](http://s13.postimg.org/htjumz81j/figura1.jpg)
 
-###2.2 PRIMA FASCIA
+### 2.2 PRIMA FASCIA
 
 Questo spazio è gestito direttamente dalla pagina Home e funziona come una normale pagina di WordPress. È possibile quindi inserire qualsiasi tipo di contenuto, come testo, immagini, video, shortcode.
 
@@ -59,7 +59,7 @@ La prima fascia è stata utilizzata per inserire tramite shortcode, uno slidesho
 
 [vedi il sito di Giorgio Galli]( http://www.ic2nova.gov.it/)
 
-###2.3 SECONDA E TERZA FASCIA
+### 2.3 SECONDA E TERZA FASCIA
 
 Queste due fasce sono identiche e svolgono le stesse funzioni. A differenza della prima, i contenuti non sono inseriti tramite l’editor della pagina ma usano invece i normali widget messi a disposizione nativamente da WordPress e, novità importante, anche alcuni widget appositamente sviluppati per Pasw 2015.
 
@@ -97,9 +97,9 @@ Allo stesso modo cancellando anche i widget testo dalle aree widget “Home (CX)
 
 ![immagine8-aree widget a una colonna](http://s18.postimg.org/95x1lpvmx/figura8.jpg)
 
-##3. I WIDGET DI PASW 2015
+## 3. I WIDGET DI PASW 2015
 
-###3.1 IL WIDGET CATEGORIE
+### 3.1 IL WIDGET CATEGORIE
 
 Nella pagina dei widget di WordPress, nella zona dedicata ai widget disponibili, troviamo un nuovo widget chiamato “PASW @ Categorie”.
 
@@ -133,7 +133,7 @@ Di seguito, il risultato ottenuto con le impostazioni in Figura 10.
 
 Il widget PASW@Categorie può essere inserito e incolonnato all’interno delle aree widget più volte secondo le categorie da filtrare.
 
-###3.2 ALCUNI ESEMPI
+### 3.2 ALCUNI ESEMPI
 
 Anche per i widget nella seconda e terza fascia, curiosiamo attraverso i siti Pasw 2015 della comunità per vedere come i nostri amici le utilizzano.
 
@@ -157,7 +157,7 @@ La terza fascia utilizza il widget “RSS” inserito in ciascuna delle aree wid
 
 [vedi il sito di Andrea Smith](http://smitterson.altervista.org/wordpress/)
 
-###3.3 I WIDGET DEI PLUGIN
+### 3.3 I WIDGET DEI PLUGIN
 
 Se nel nostro tema attiviamo alcuni plugin indispensabili per il sito scolastico, come ad esempio, quelli realizzati da **Marco Milesi** e **Ignazio Scimone**, noteremo che tra i widget disponibili, oltre al già citato **PASW@Categorie** se ne aggiungeranno altri, anche in questo caso, appositamente sviluppati per essere utilizzati nelle **aree widget**.
 
@@ -173,14 +173,14 @@ Possiamo vederne alcuni in azione nella homepage del sito di **Giorgio Galli**, 
 
 [Vedi il sito di Giorgio Galli](http://www.ic2nova.gov.it/)
 
-##4. IMMAGINI IN EVIDENZA
+## 4. IMMAGINI IN EVIDENZA
 
-###4.1 A COSA SERVONO
+### 4.1 A COSA SERVONO
 
 Altra novità introdotta con la nuova versione del tema, è l’attivazione della funzione di WordPress ”Immagine in evidenza”. La sua utilizzazione, ci consente di associare a un articolo una specifica immagine che sarà
 richiamata ogni qualvolta, si visualizza l’articolo stesso.
 
-###4.2 UTILIZZO
+### 4.2 UTILIZZO
 
 * Aprire l’articolo al quale si vuole associare l’immagine.
 * Scorrere verso il basso per individuare sulla destra il Mega box “Immagine in evidenza”.
@@ -190,9 +190,9 @@ richiamata ogni qualvolta, si visualizza l’articolo stesso.
 
 È possibile vedere un esempio del risultato riferito al widget PASW@Categorie in Figura 11.
 
-##5. CONCLUSIONI
+## 5. CONCLUSIONI
 
 In questo Tutorial sono state prese in esame le novità introdotte nella Homepage di Pasw 2015, focalizzando l’attenzione, in modo particolare, sul contenitore (lo spazio dei contenuti in mezzo le due sidebar SX e DX). Volutamente, quindi, si è evitato di approfondire altri elementi quali, la testata, il footer, le sidebar. Questi elementi fanno parte della struttura generale del tema e forse è meglio approfondirli in un prossimo tutorial.
 
-##6. Videotutorial, dal canale pasw di Youtube
+## 6. Videotutorial, dal canale pasw di Youtube
 * [pasw2015 home page](http://www.youtube.com/watch?v=7eFYR6qiYfU), a cura di Alberto Ardizzone
