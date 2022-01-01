@@ -27,7 +27,7 @@ Al contrario, se l'obbiettivo è quello di mostrare o nascondere pochi widget su
 ### Tassonomia destinatari
 Questa funzione genera una tassonomia personalizzata denominata “Utenti” e permette di associare le pagine e gli articoli ad una tipologia di utenza a scelta tra Docenti, Alunni, Genitori, Personale ATA. Gli archivi dei contenuti si possono visualizzare all’interno di una pagina attraverso shortcode.
 
-####Opzioni shortcode:
+#### Opzioni shortcode:
 
 1. **tipo**        puo' assumere i valori post o page – filtra il risultato per la tipologia 
 2. **utente**      puo' assumere uno dei valori presenti nella tabella articoli → utenti	 
@@ -38,7 +38,7 @@ Questa funzione genera una tassonomia personalizzata denominata “Utenti” e p
 7. **riassunto**   puo' assumere valore si/no – visualizza o meno il riassunto articoli 
 8. **immagine**    puo' assumere valore si/no – visualizza o meno l'immagine in evidenza assegnata all'articolo 
 
-####Esempi di shortcode:
+#### Esempi di shortcode:
 
 [destinatari tipo="post,page" utente="alunni" numero="5" anno="2014" link="" ordine="date"]
 
@@ -91,7 +91,7 @@ Entrando nel menù cookie law info è possibile impostare il setting del modulo 
 
 8. personalizzare i messaggi delle varie componenti (banner informativa breve – messaggio di blocco in articoli / pagine – messaggio di blocco nei widget [visto che il widget di norma hanno spazio ridotto ho voluto dare la possibilità di inserire un messaggio ridotto])
 
-####Shortcode:
+#### Shortcode:
 
 il modulo permette di utilizzare due shortcode
 
@@ -104,7 +104,7 @@ il modulo permette di utilizzare due shortcode
 
 **[cookie-control]** da inserire di norma nella pagina della informativa estesa, visualizza lo stato dell'accettazione o meno dei cookie e l'eventuale revoca consenso
 
-##Videotutorial, Youtube
+## Videotutorial, Youtube
 * [Modulo EU Law Cookie](https://www.youtube.com/watch?v=81klU7yEJX8), a cura di Christian Ghellere
 * [Modulo EU Law Cookie Nuova versione (Pasw2015 v.1.6.3)](https://www.youtube.com/watch?v=3Z4tAZ4CGYI), a cura di Christian Ghellere
 
